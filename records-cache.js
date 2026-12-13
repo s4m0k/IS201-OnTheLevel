@@ -8,22 +8,23 @@ function readCachedRecords() {
   }
 }
 
-async function refreshRecords() {
-  const path = '/api/v1/is201/data';
-  const apiUrl = location.origin === 'https://onthelevel.brtly.ph'
-    ? path
-    : `https://is201-api.brtly.ph${path}`;
-  const response = await fetch(apiUrl, {
-    cache: 'no-store'
-  });
-  if (!response.ok) throw new Error(`Could not load records: HTTP ${response.status}`);
-
-  const records = await response.json();
-  if (!Array.isArray(records)) throw new Error('Expected a list of model records.');
+function rememberRecords(records) {
   try {
     localStorage.setItem(recordsCacheKey, JSON.stringify(records));
   } catch (error) {
     console.warn('Could not save records locally:', error.message);
   }
+}
+
+async function fetchRecordList(url) {
+  const response = await fetch(url, { cache: 'no-store' });
+  if (!response.ok) throw new Error(`Could not load records: HTTP ${response.status}`);
+  const records = await response.json();
+  if (!Array.isArray(records)) throw new Error('Expected a list of model records.');
+  rememberRecords(records);
   return records;
+}
+
+function refreshRecords() {
+  return fetchRecordList('records.json');
 }

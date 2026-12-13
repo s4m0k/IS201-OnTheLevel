@@ -56,12 +56,8 @@ async function fetchRecords() {
 createServer(async (request, response) => {
   response.setHeader('Cache-Control', 'no-store');
   response.setHeader('Content-Type', 'application/json; charset=utf-8');
-  response.setHeader('Vary', 'Origin');
-
-  if (request.headers.origin === 'null') {
-    response.setHeader('Access-Control-Allow-Origin', 'null');
-    response.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
-  }
+  response.setHeader('Access-Control-Allow-Origin', '*');
+  response.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
 
   function send(status, body) {
     response.writeHead(status).end(body);

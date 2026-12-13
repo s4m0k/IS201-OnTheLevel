@@ -83,7 +83,7 @@ async function loadModel() {
   const cachedModel = modelFromRecords(readCachedRecords());
   try {
     const model = modelFromRecords(await refreshRecords());
-    if (!model) throw new Error('The API did not return a usable model.');
+    if (!model) throw new Error('The records did not contain a usable model.');
     return model;
   } catch (error) {
     if (!cachedModel) throw error;
