@@ -179,7 +179,7 @@
     "data": {
       "author": "Carlo",
       "name": "Human Oversight",
-      "description": "description here",
+      "description": "How many eligibility decisions a person reviews before they stand.",
       "options": [
         {
           "label": "Limited Review",
@@ -195,12 +195,13 @@
         }
       ],
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-06T11:39:28+00:00"
+    "revision": 2,
+    "updated": "2026-12-14T13:31:07+00:00"
   },
   {
     "id": "19c386e2-df51-434b-8532-e404ec6e3deb",
@@ -1380,5 +1381,802 @@
     },
     "revision": 1,
     "updated": "2026-12-09T04:08:07+00:00"
+  },
+  {
+    "id": "0930d8a4-c731-4ef4-b2ef-f5b29bae37ab",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The combination of extensive data collection and limited explanations significantly undermines transparency and accountability. Applicants provide substantial personal information without sufficient understanding of how their data influences eligibility decisions. This makes it more difficult to identify data misuse, challenge incorrect assessments, and hold responsible authorities accountable.",
+      "evidence": "Republic Act No. 10173 (2012), Data Privacy Act of 2012, Section 11: General Data Privacy Principles, particularly transparency, legitimate purpose, and proportionality.\n\n⁠National Privacy Commission – Data Privacy Act of 2012",
+      "assumptions": "Extensive personal information is collected and used in eligibility assessments, while applicants receive limited explanations about how their information influences decisions and how incorrect decisions can be challenged.",
+      "limitations": "The model does not account for independent audits, separate privacy notices, regulatory oversight, or alternative grievance mechanisms that may mitigate the negative consequences of this combination.",
+      "delta": -15,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "a61dc14e-9293-449a-8990-7b6cdd1b8530",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:04:35+00:00"
+  },
+  {
+    "id": "a9dd695f-4180-4ca5-b7f8-184d492a48ce",
+    "kind": "interactions",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Handing out physical cash 12 times a year takes heavy staff time, travel, security, and long queues every month, which slows down payouts and wastes administrative budget.",
+      "evidence": "World Bank. (2019). Making Payments More Efficient for the Philippines Conditional Cash Transfer Program (World Bank Social Protection Policy Note No. 20, \"Payment Process and Timeline\" & \"Payment Modes,\" pp. 4–6 — documenting that over-the-counter physical cash payouts in 4Ps require 4 weeks for payout scheduling/completion plus 1 month for liquidation and cost ₱14–₱50 per transaction). https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Staff have to manually verify IDs, transport cash, and balance records at physical sites every single month.",
+      "limitations": "Does not account for local cash-out partners or community centers that could reduce travel and waiting lines.",
+      "delta": -12,
+      "variable2": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option2": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:23:38+00:00"
+  },
+  {
+    "id": "baf63cae-de86-4747-8bfc-2ea3869739c9",
+    "kind": "interactions",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Checking beneficiary records every three months keeps household lists up to date without overloading staff, ensuring aid goes to the right people.",
+      "evidence": "Albert, J. R. G., Orbeta, A. C., Jr., Melad, K. A. M., & Mahmoud, M. A. (2024). Is the 4Ps Targeting and Reaching the \"Right\" Beneficiaries? An Assessment of the Veracity of the List of Pantawid Pamilya/4Ps Beneficiaries (PIDS Discussion Paper Series No. 2024-27 — Abstract & Data Veracity Analysis on static vs. dynamic household record consistency, pp. ii, 1–2). Philippine Institute for Development Studies (PIDS). https://doi.org/10.62986/dp2024.27",
+      "assumptions": "Beneficiary records are checked and updated before each quarterly payout using reliable local or government records.",
+      "limitations": "Families who face sudden emergencies in the middle of a quarter will have to wait until the next check to be included.",
+      "delta": 10,
+      "variable2": "019b83b8-ba19-4edf-8b93-e0f098881d50",
+      "option2": "80ede976-6ee2-4fa1-86a0-e4a131eddf09",
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:33:43+00:00"
+  },
+  {
+    "id": "7d5f1496-ffa7-44e8-9595-a844354c1c85",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The combination of limited explanations and limited human review weakens both external and internal accountability mechanisms. Applicants have insufficient information to challenge incorrect decisions, while limited internal review reduces the likelihood of detecting and correcting errors. Together, these conditions increase the risk of erroneous or unjust decisions remaining unresolved.",
+      "evidence": "Tabassi, E. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). National Institute of Standards and Technology (NIST).\n\n⁠https://doi.org/10.6028/NIST.AI.100-1",
+      "assumptions": "Applicants receive limited explanations of eligibility decisions, and only a small proportion of decisions undergo human review. Both mechanisms are important for detecting errors and ensuring accountability.",
+      "limitations": "The model does not account for independent audits, external regulatory oversight, or alternative complaint mechanisms that may compensate for limited explanations and human review.",
+      "delta": -10,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:34:03+00:00"
+  },
+  {
+    "id": "65bae351-8e7f-4cc6-a278-5a6deaa04d05",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Combining fully automated eligibility decisions with limited explanations increases the risk of unfair exclusion. Applicants may be unable to understand the basis of automated decisions, identify incorrect information, or effectively challenge erroneous outcomes.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.\n\n⁠https://doi.org/10.1596/978-1-4648-1577-5",
+      "assumptions": "Fully automated eligibility decisions may contain errors, and limited explanations prevent applicants from adequately understanding and challenging incorrect outcomes.",
+      "limitations": "The model does not account for the reliability of automated decision mechanisms, independent audits, or alternative grievance mechanisms that may help identify and correct unfair decisions.",
+      "delta": -10,
+      "variable2": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option2": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:38:11+00:00"
+  },
+  {
+    "id": "543a824b-1e9c-49fa-bd36-1297ce771169",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Combining minimal data collection with transparent decisions and formal appeal mechanisms strengthens data privacy and protection. Applicants can understand how their personal information influences eligibility decisions and request corrections without being required to disclose unnecessary personal information.",
+      "evidence": "Republic Act No. 10173 (2012), Data Privacy Act of 2012, Section 11 (General Data Privacy Principles) and Section 16 (Rights of the Data Subject).\n\n⁠https://privacy.gov.ph/data-privacy-act/",
+      "assumptions": "Only necessary personal information is collected, decision notices are communicated securely, and appeal procedures allow applicants to correct inaccurate personal information without unnecessary disclosure.",
+      "limitations": "The model does not account for unauthorized access, insecure data storage, data breaches, or improper disclosure of personal information during the appeal process.",
+      "delta": 5,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "1e7514ff-ad51-477b-8384-70a456e98fc8",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:39:57+00:00"
+  },
+  {
+    "id": "9a782595-ad8f-42f9-b864-63541c1a6256",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "No person catches households the score wrongly excludes; Listahanan's exclusion error was 18% for the first models and 8% for Listahanan 2.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:17:29+00:00"
+  },
+  {
+    "id": "62992b1a-bb94-4ea1-aa2c-1dda91314f12",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Household income and employment data used for automated scoring are only 71-76% accurate, and urban targeting about 40%.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:19:14+00:00"
+  },
+  {
+    "id": "70fee917-bcbc-44c0-9aa3-06554ecbd90b",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "There is no clear path for a household to have an automated decision reviewed, the failure the Robodebt Royal Commission found.",
+      "evidence": "Royal Commission into the Robodebt Scheme (2023), Recommendation 17.1, via Parliament of Australia FlagPost. https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/FlagPost/2023/July/Robodebt-RC-legislative-recommendations",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:20:34+00:00"
+  },
+  {
+    "id": "17c5a28a-ad18-401f-aa0b-2087c79fd6e0",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "The Data Privacy Act gives people the right to know about automated processing that is the sole basis of a decision about them.",
+      "evidence": "Republic Act No. 10173 (Data Privacy Act of 2012), Sec. 16(c)(6). https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:20:58+00:00"
+  },
+  {
+    "id": "f0e3c0e9-550c-4f71-8dd0-ae2a19f4978a",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Almost no staff time is needed per case.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": 15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:19+00:00"
+  },
+  {
+    "id": "1c94a281-90d6-48d8-97d7-b9877fa9c131",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Automated scoring keeps the cost per case low and predictable as the caseload grows.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:37+00:00"
+  },
+  {
+    "id": "ccf4e5e3-f83e-4fef-a755-c90f6d3e1ec2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "4Ps now registers CBMS-identified households, checks identity through PhilSys, and has a social worker confirm eligibility, which catches score errors.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:57+00:00"
+  },
+  {
+    "id": "458fa2ee-3e77-4ea5-8d6d-16d59aae4ff8",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "A social worker's validation catches errors in registry data that is only 71-76% accurate.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/ ; PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:18+00:00"
+  },
+  {
+    "id": "cee41cec-410e-4a37-91d1-3795e773f34f",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The social worker checks against the fixed eligibility criteria in RA 11310, so decisions are consistent and explainable.",
+      "evidence": "Republic Act No. 11310 (4Ps Act), Sec. 6. https://legacy.senate.gov.ph/republic_acts/ra%2011310.pdf",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:37+00:00"
+  },
+  {
+    "id": "cdfd5777-cafb-4315-afe2-fc358361eedb",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Validation adds one field step per household.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:57+00:00"
+  },
+  {
+    "id": "becfca8e-6488-41df-9b25-1673e6ed5704",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "The social worker's assessment decides the aid, and urgent cases may proceed with incomplete documents.",
+      "evidence": "DSWD Field Office X. Assistance to Individuals in Crisis Situation. https://fo10.dswd.gov.ph/services/assistance-in-crisis-situation/to-individuals",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:23:17+00:00"
+  },
+  {
+    "id": "c3c212ff-cdf6-4c77-8e4e-520c56c92093",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Every case needs an assessment, and a Social Case Study Report for aid above Php5,000.",
+      "evidence": "DSWD Field Office X. Assistance to Individuals in Crisis Situation. https://fo10.dswd.gov.ph/services/assistance-in-crisis-situation/to-individuals",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:24:14+00:00"
+  },
+  {
+    "id": "2fe613ee-7039-401c-8ae9-ebfc1dfc5d86",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "COA's 2025 audit flagged P397.45 million in duplicate, multiple and overlapping AICS payments under case-by-case decisions.",
+      "evidence": "Inquirer (21 Oct 2026). COA flags P397M duplicate, overlapping AICS payments. https://newsinfo.inquirer.net/2327916/coa-flags-p397m-duplicate-overlapping-aics-payments",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:24:39+00:00"
+  },
+  {
+    "id": "bcdbf3a7-5cb4-459d-a678-55189f28ded8",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "The AICS budget line grew from P34.277 billion in 2024 to P44.744 billion in 2025, and DSWD had 2,993 regular staff for about 61.6 million clients in 2022.",
+      "evidence": "Philstar (7 Jan 2025). DSWD's AICS gets additional P9.5 billion this year. https://www.philstar.com/headlines/2025/01/07/2412353/dswds-aics-gets-additional-p95-billion-year ; Manila Bulletin (23 Aug 2022). Recto on DSWD: so many clients, so few employees. https://mb.com.ph/2022/08/23/recto-on-dswd-so-many-clients-so-few-employees",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:00+00:00"
+  },
+  {
+    "id": "e92a8564-4d15-46e9-9a8a-55dd41a731ab",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "The Dutch childcare benefits algorithm ran with no meaningful human oversight and wrongly flagged tens of thousands of parents.",
+      "evidence": "Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:27+00:00"
+  },
+  {
+    "id": "4f490d2d-d046-473a-bf61-6d04fb8d4533",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Without routine review, wrong flags and exclusions stay in the list until someone complains, as in the Dutch case.",
+      "evidence": "Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:48+00:00"
+  },
+  {
+    "id": "e330a3d2-b1e5-4c7b-ac4e-37994a64498c",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Waiting for complaints leaves the path to review to the household (Robodebt Royal Commission, Rec. 17.1).",
+      "evidence": "Royal Commission into the Robodebt Scheme (2023), Recommendation 17.1, via Parliament of Australia FlagPost. https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/FlagPost/2023/July/Robodebt-RC-legislative-recommendations",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:26:09+00:00"
+  },
+  {
+    "id": "66c49b10-8207-432c-b110-231c3d2b688e",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Staff handle only the cases that come back.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:01+00:00"
+  },
+  {
+    "id": "0c074250-5073-4886-bc8d-ea6ce797dc33",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Listahanan's design posts the list in the barangay for 30 days and has a Local Verification Committee decide complaints, so wrongly excluded households get a second look.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:23+00:00"
+  },
+  {
+    "id": "3c13e771-52e0-4df1-81b7-6e7c4ce0e888",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Reviewing rejections and uncertain cases corrects some targeting errors without reviewing every case.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:48+00:00"
+  },
+  {
+    "id": "42df8b77-9874-4c58-a757-892b28e00a55",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Each rejection gets a documented review by a named committee within five days.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:07+00:00"
+  },
+  {
+    "id": "c3e7a96d-275e-4195-a6ff-f0fc5ba30cc9",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Review adds staff time only for rejections and flagged cases.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:27+00:00"
+  },
+  {
+    "id": "21283068-55d6-4f0d-b883-d846b3b5b2ce",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Every case gets a person, so no household is excluded by the score alone.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:45+00:00"
+  },
+  {
+    "id": "5b9b21b1-fafb-41c2-803e-83061f9881c2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Every decision has a person accountable for it and a record of the review.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:29:34+00:00"
+  },
+  {
+    "id": "3541abdf-a215-413b-88a5-b7f6509e6d17",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "A person checks every case, which catches some data errors.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:29:54+00:00"
+  },
+  {
+    "id": "5e4676b9-8789-4e30-9179-bcd8658244c2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "In Listahanan 1, 1,441,874 complaints and appeals were filed and about 80% needed a household visit; reviewing every case multiplies that load.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": -20,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:30:16+00:00"
+  },
+  {
+    "id": "4086ed7a-95f7-4ea5-8721-df99b72716ff",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Reviewing every case needs added staff on an already thin DSWD workforce.",
+      "evidence": "Manila Bulletin (23 Aug 2022). Recto on DSWD: so many clients, so few employees. https://mb.com.ph/2022/08/23/recto-on-dswd-so-many-clients-so-few-employees",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:30:36+00:00"
+  },
+  {
+    "id": "f7df0e2a-757f-4530-928e-88dccaae9f7d",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "When the score alone decides and a person looks only after a complaint, a household wrongly excluded by data that is only 71-76% accurate stays excluded unless it knows to complain, the pattern seen in Robodebt and the Dutch child benefit case.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain ; Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "Fully automated decisions stand unless the household complains, and many wrongly excluded households do not complain.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -15,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:31:45+00:00"
+  },
+  {
+    "id": "2ab33cbb-bfab-4996-af26-6571dd9c354c",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Scoring errors from registry data that is only 71-76% accurate stay on the list, because no reviewer sees most automated decisions and few wrongly excluded households complain.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "Fully automated decisions stand unless the household complains, and many wrongly excluded households do not complain.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -5,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:07+00:00"
+  },
+  {
+    "id": "915272fe-8ed5-4cfc-82ce-7c629ec7d03a",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "The 4Ps law revalidates households only every three years, so a household whose situation changes keeps its old result, and with limited review no person checks it in between.",
+      "evidence": "Republic Act No. 11310 (4Ps Act), Sec. 5. https://legacy.senate.gov.ph/republic_acts/ra%2011310.pdf",
+      "assumptions": "Eligibility runs on existing registry records with no fresh validation, and a person looks at a case only after a complaint.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -10,
+      "variable2": "019b83b8-ba19-4edf-8b93-e0f098881d50",
+      "option2": "fd8a4a7b-8bec-4f2c-9994-d85c814a1bfd",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:31+00:00"
+  },
+  {
+    "id": "d44d0f74-7fe1-49c8-b85a-f50ca1f71951",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Collecting extensive personal data and feeding it into decisions no person reviews goes against the Data Privacy Act's proportionality principle and its right to know about decisions based only on automated processing.",
+      "evidence": "Republic Act No. 10173 (Data Privacy Act of 2012), Sec. 11 and Sec. 16(c)(6). https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "The system collects more personal data than eligibility needs and uses all of it for automated scoring.",
+      "limitations": "A legal-risk judgment; no measured figure behind this weight.",
+      "delta": -10,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "a61dc14e-9293-449a-8990-7b6cdd1b8530",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:53+00:00"
   }
 ]

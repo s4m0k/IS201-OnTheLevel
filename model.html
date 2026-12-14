@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>AyudaSim PH — How the Model Works | IS 201</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -43,7 +44,7 @@
   <main class="container">
     <section class="hero">
       <h1>How the Model Works</h1>
-      <p class="lead">Each indicator starts at its baseline, then adds the effects of all matching rules. If any raw total falls outside 0–100, the simulator reduces every change from baseline by the same factor until all scores fit. Baselines stay fixed, and the relative size of each gain or loss is preserved.</p>
+      <p class="lead">Each indicator starts at its baseline, then adds the effects of all matching rules and interactions. If any raw total falls outside 0–100, the simulator reduces every change from baseline by the same factor until all scores fit. Baselines stay fixed, and the relative size of each gain or loss is preserved.</p>
     </section>
 
     <p id="modelStatus" role="status">Loading model data…</p>
@@ -72,9 +73,44 @@
           </table>
         </div>
       </section>
+      <section class="active-rules" aria-labelledby="interactionsHeading">
+        <h2 id="interactionsHeading">Interactions</h2>
+        <p>An interaction applies its score change only when both listed choices are selected.</p>
+        <div class="table-wrap">
+          <table aria-labelledby="interactionsHeading">
+            <thead>
+              <tr>
+                <th scope="col">Matching conditions</th>
+                <th scope="col">Indicator</th>
+                <th scope="col">Score change</th>
+                <th scope="col">Rationale</th>
+              </tr>
+            </thead>
+            <tbody id="modelInteractions"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="card active-rules" aria-labelledby="dimensionsHeading">
+        <h2 id="dimensionsHeading">Additional Ethical Dimensions</h2>
+        <p style="margin-bottom: 0.75rem;">Alongside Equity and Social Justice, Technology Governance and Responsible Innovation, Computing and Sustainability, and Privacy, Data, and Digital Rights, the model applies two further ethical dimensions across its rules and interactions:</p>
+        <ul style="padding-inline-start: 1.25rem; display: grid; gap: 0.65rem;">
+          <li>
+            <strong>AI and automated decision-making:</strong> <em>Eligibility Decision Mechanism</em> and <em>Human Oversight</em> model how far eligibility decisions are automated and whether a person reviews them before they stand, drawing on Australia's Robodebt Royal Commission (Recommendation 17.1), the Dutch childcare benefits algorithm scandal, and Section 16(c)(6) of the Data Privacy Act of 2012 (RA 10173).
+          </li>
+          <li>
+            <strong>Ethical frameworks:</strong> The simulator's trade-offs set a utilitarian view (<em>Efficiency</em> and <em>Sustainability</em>: delivering the most assistance within available staff and budget) against rights- and justice-based views (<em>Fairness</em>, <em>Transparency and Accountability</em>, and <em>Data Privacy and Protection</em>: preventing wrongful exclusion of eligible households and upholding rights to explanation, review, and proportionate data collection).
+          </li>
+        </ul>
+      </section>
+      <section class="card active-rules" aria-labelledby="weightsHeading">
+        <h2 id="weightsHeading">How Weights Were Set</h2>
+        <p style="margin-bottom: 0.65rem;">Every indicator starts at a baseline of <strong>50</strong> on a 0–100 scale. Each rule or interaction adjusts one indicator, mostly in steps of 5 between −20 and +20, sized by the strength of its supporting evidence. Weights without a measured empirical figure behind them are explicitly labelled as hypothetical model assumptions.</p>
+        <p style="margin-bottom: 0.65rem;">When an extreme combination of options pushes any raw total below 0 or above 100, the simulator multiplies every indicator's change from baseline by a single shared scale factor so the most extreme total lands on 0 or 100 instead of clipping individual scores. For example, on the Simulator's default choices, stacked negative rules push Fairness below 0 and proportionally scale all indicator shifts together.</p>
+        <p>These numbers are hypothetical points meant to show the direction and rough relative size of modeled ethical trade-offs, not measured real-world effects.</p>
+      </section>
       <section class="card active-rules" aria-labelledby="limitationsHeading">
         <h2 id="limitationsHeading">Assumptions and Limitations</h2>
-        <p>Baselines and rule weights are hypothetical points on a 0–100 scale. The total describes the direction of the modeled trade-offs. It cannot predict actual outcomes, costs, or who will receive assistance.</p>
+        <p style="margin-bottom: 0.65rem;">Baselines and score adjustments are hypothetical points on a 0–100 scale. The total describes the direction of the modeled trade-offs. It cannot predict actual outcomes, costs, or who will receive assistance.</p>
         <p>The same rules apply across the selected scenario. The model does not vary effects by household or locality, so the scores can hide differences in financial access, infrastructure, and administrative capacity.</p>
       </section>
     </div>
@@ -84,8 +120,8 @@
     <p>&copy; 2026 On the Level · Ayuda PH</p>
     <p>IS 201 Final Group Project · Philippine Social Assistance Distribution</p>
   </footer>
-  <script src="records-cache.js"></script>
-  <script src="model-data.js?v=82e682dd"></script>
-  <script src="model.js?v=9379f53f"></script>
+  <script src="records-cache.js?v=20261215"></script>
+  <script src="model-data.js?v=20261215"></script>
+  <script src="model.js?v=20261215"></script>
 </body>
 </html>

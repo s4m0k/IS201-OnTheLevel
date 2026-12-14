@@ -1,4 +1,5 @@
-const recordsCacheKey = 'is201.records';
+const recordsCacheKey = 'is201.records.v2';
+const bundledSnapshotUrl = 'data/records-snapshot.json';
 
 function readCachedRecords() {
   try {
@@ -16,15 +17,24 @@ function rememberRecords(records) {
   }
 }
 
-async function fetchRecordList(url) {
+async function fetchModelFromUrl(url, label) {
   const response = await fetch(url, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`Could not load records: HTTP ${response.status}`);
+  if (!response.ok) throw new Error(`Could not load ${label}: HTTP ${response.status}`);
   const records = await response.json();
-  if (!Array.isArray(records)) throw new Error('Expected a list of model records.');
+  const model = modelFromRecords(records);
+  if (!model) throw new Error(`${label} did not return a usable model.`);
   rememberRecords(records);
-  return records;
+  return model;
 }
 
-function refreshRecords() {
-  return fetchRecordList('records.json');
+function refreshModel() {
+  const path = '/api/v1/is201/data';
+  const apiUrl = location.origin === 'https://onthelevel.brtly.ph'
+    ? path
+    : `https://is201-api.brtly.ph${path}`;
+  return fetchModelFromUrl(apiUrl, 'API records');
+}
+
+function loadBundledModel() {
+  return fetchModelFromUrl(bundledSnapshotUrl, 'bundled snapshot');
 }

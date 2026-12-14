@@ -4,7 +4,12 @@ const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
 
-const context = vm.createContext({});
+const warnings = [];
+const context = vm.createContext({
+  console: {
+    warn: message => warnings.push(String(message))
+  }
+});
 const source = fs.readFileSync(path.join(__dirname, '..', 'model-data.js'), 'utf8');
 vm.runInContext(source, context, { filename: 'model-data.js' });
 const scoreModel = vm.runInContext('scoreModel', context);
@@ -95,4 +100,114 @@ test('the record parser preserves each valid baseline, including 0 and 100', () 
     { id: 'third', kind: 'indicators', data: { baseline: 100 } }
   ]);
   assert.deepEqual([...model.indicators.values()].map(indicator => indicator.baseline), [80, 0, 100]);
+});
+
+test('separate interaction records apply only when both choices match', () => {
+  const options = [{ id: 'on', label: 'On' }, { id: 'off', label: 'Off' }];
+  const rule = { variable: 'appeals', option: 'on', indicator: 'accountability', delta: -5 };
+  const interaction = { ...rule, variable2: 'collection', option2: 'on', delta: -15 };
+  const { indicators, rules } = modelFromRecords([
+    { id: 'appeals', kind: 'variables', data: { options } },
+    { id: 'collection', kind: 'variables', data: { options } },
+    { id: 'accountability', kind: 'indicators', data: { baseline: 50 } },
+    { id: 'rule', kind: 'rules', data: rule },
+    { id: 'interaction', kind: 'interactions', data: interaction },
+    { id: 'invalid', kind: 'interactions', data: { ...interaction, option2: undefined } }
+  ]);
+
+  function score(appeals, collection) {
+    const selections = new Map([['appeals', appeals], ['collection', collection]]);
+    return scoreModel(indicators, rules, selections).results.get('accountability').score;
+  }
+
+  assert.equal(rules.length, 2);
+  assert.equal(score('on', 'on'), 30);
+  assert.equal(score('on', 'off'), 45);
+  assert.equal(score('off', 'on'), 50);
+  assert.equal(score('off', 'off'), 50);
+});
+
+test('interaction adjustments count toward upper and lower global scaling', () => {
+  const options = [{ id: 'on', label: 'On' }];
+  const records = [
+    { id: 'a', kind: 'variables', data: { options } },
+    { id: 'b', kind: 'variables', data: { options } },
+    { id: 'target', kind: 'indicators', data: { baseline: 50 } },
+    { id: 'other', kind: 'indicators', data: { baseline: 50 } },
+    { kind: 'rules', data: { variable: 'a', option: 'on', indicator: 'other', delta: 10 } }
+  ];
+  const selections = new Map([['a', 'on'], ['b', 'on']]);
+
+  for (const delta of [80, -80]) {
+    const { indicators, rules } = modelFromRecords([...records, {
+      kind: 'interactions',
+      data: { variable: 'a', option: 'on', variable2: 'b', option2: 'on', indicator: 'target', delta }
+    }]);
+    const { results, scale } = scoreModel(indicators, rules, selections);
+    assert.equal(scale, 0.625);
+    assert.equal(results.get('target').score, delta > 0 ? 100 : 0);
+    assert.equal(results.get('other').score, 56.25);
+  }
+});
+
+test('mirror interaction pair on the same indicator counts once and keeps the newest record', () => {
+  warnings.length = 0;
+  const options = [{ id: 'on', label: 'On' }];
+  const { indicators, rules } = modelFromRecords([
+    { id: 'a', kind: 'variables', data: { options } },
+    { id: 'b', kind: 'variables', data: { options } },
+    { id: 'fairness', kind: 'indicators', data: { baseline: 50 } },
+    {
+      id: 'older',
+      kind: 'interactions',
+      updated: '2026-12-14T10:00:00+00:00',
+      data: { variable: 'a', option: 'on', variable2: 'b', option2: 'on', indicator: 'fairness', delta: -10 }
+    },
+    {
+      id: 'newer',
+      kind: 'interactions',
+      updated: '2026-12-14T12:00:00+00:00',
+      data: { variable: 'b', option: 'on', variable2: 'a', option2: 'on', indicator: 'fairness', delta: -15 }
+    }
+  ]);
+
+  const selections = new Map([['a', 'on'], ['b', 'on']]);
+  const { results, activeRules } = scoreModel(indicators, rules, selections);
+  assert.equal(rules.length, 1);
+  assert.equal(activeRules.length, 1);
+  assert.equal(rules[0].id, 'newer');
+  assert.equal(results.get('fairness').score, 35);
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /older/);
+});
+
+test('reversed interaction pair targeting a different indicator counts both', () => {
+  warnings.length = 0;
+  const options = [{ id: 'on', label: 'On' }];
+  const { indicators, rules } = modelFromRecords([
+    { id: 'a', kind: 'variables', data: { options } },
+    { id: 'b', kind: 'variables', data: { options } },
+    { id: 'fairness', kind: 'indicators', data: { baseline: 50 } },
+    { id: 'accuracy', kind: 'indicators', data: { baseline: 50 } },
+    {
+      id: 'first',
+      kind: 'interactions',
+      updated: '2026-12-14T10:00:00+00:00',
+      data: { variable: 'a', option: 'on', variable2: 'b', option2: 'on', indicator: 'fairness', delta: -15 }
+    },
+    {
+      id: 'second',
+      kind: 'interactions',
+      updated: '2026-12-14T12:00:00+00:00',
+      data: { variable: 'b', option: 'on', variable2: 'a', option2: 'on', indicator: 'accuracy', delta: -5 }
+    }
+  ]);
+
+  const selections = new Map([['a', 'on'], ['b', 'on']]);
+  const { results, activeRules } = scoreModel(indicators, rules, selections);
+  assert.equal(rules.length, 2);
+  assert.equal(activeRules.length, 2);
+  assert.equal(results.get('fairness').score, 35);
+  assert.equal(results.get('accuracy').score, 45);
+  assert.equal(warnings.length, 0);
 });

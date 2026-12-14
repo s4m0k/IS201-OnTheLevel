@@ -1,6 +1,10 @@
 # On the Level
 
-Ayuda PH is an IS 201 ethics simulator for Philippine social assistance distribution. The simulator reads `records.json` from this repository.
+Ayuda PH (AyudaSim PH) is an IS 201 ethics simulator for Philippine social assistance distribution.
+
+## How records load
+
+The site requests fresh model records from `/api/v1/is201/data` on `https://onthelevel.brtly.ph` (or `https://is201-api.brtly.ph/api/v1/is201/data` from other hosts) and caches the last valid model in `localStorage`. If both the API and `localStorage` are unavailable (for example when offline or if the proxy server is down), the site falls back to the bundled snapshot at `data/records-snapshot.json`.
 
 ## Test locally
 
@@ -12,17 +16,35 @@ python -m http.server 5500
 
 Open [http://127.0.0.1:5500](http://127.0.0.1:5500).
 
-Serve the folder with a local server. The pages request `records.json` from the site, and that request does not succeed when an HTML file is opened directly from File Explorer.
+Serve the folder with a local server. Opening HTML files directly from File Explorer blocks loading `data/records-snapshot.json`.
+
+### Run tests and record checks (requires Node.js)
+
+```bash
+node --test tests/
+node scripts/check-records.mjs data/records-snapshot.json
+```
+
+To check the live API directly:
+
+```bash
+node scripts/check-records.mjs
+```
 
 ## Deploy with GitHub Pages
 
 Publish the `main` branch from the repository root:
 
-1. Push `main` to GitHub.
+1. Push `main` to the public GitHub repository.
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and the `/ (root)` folder, then save.
 
-The published site is [https://onthelevel.github.io/IS201/](https://onthelevel.github.io/IS201/) when the repository is `onthelevel/IS201`.
+Published address:
+- `https://onthelevel.github.io/IS201/`
 
-To publish an updated model, replace `records.json`, then commit and push that file. GitHub Pages serves the new copy after the next deployment.
+Before submission, refresh `data/records-snapshot.json` from the live API so the bundled fallback matches the final modeler records:
+
+```bash
+curl -s https://is201-api.brtly.ph/api/v1/is201/data -o data/records-snapshot.json
+```

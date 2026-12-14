@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>AyudaSim PH — Home | IS 201 Ethics Simulator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -49,7 +50,7 @@
       </p>
       <div style="margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
         <a href="simulator.html" class="btn">Launch the Policy Simulator &rarr;</a>
-        <a href="model.html" class="btn btn-outline">Inspect Rules &amp; Evidence</a>
+        <a href="model.html" class="btn btn-outline">Inspect Rules, Interactions &amp; Evidence</a>
       </div>
     </section>
 
@@ -130,9 +131,10 @@
     <p>&copy; 2026 On the Level · Ayuda PH</p>
     <p>IS 201 Final Group Project · Philippine Social Assistance Distribution</p>
   </footer>
-  <script src="records-cache.js"></script>
+  <script src="records-cache.js?v=20261215"></script>
+  <script src="model-data.js?v=20261215"></script>
   <script>
-    refreshRecords().catch(error => console.warn(error.message));
+    loadModel().catch(error => console.warn(error.message));
   </script>
 </body>
 </html>

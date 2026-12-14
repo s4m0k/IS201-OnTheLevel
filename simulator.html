@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>AyudaSim PH — Policy Simulator | IS 201</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -77,7 +78,11 @@
         <h2 id="ruleHeading">Active Rules <span class="rule-count" id="ruleCount"></span></h2>
         <div class="rule-grid" id="ruleList"></div>
       </section>
-      <p class="simulator-note">Indicator scores use hypothetical weights to illustrate ethical trade-offs. Open a score calculation to see its baseline, the effect of each matching rule, and any shared scaling.</p>
+      <section class="active-rules card" aria-labelledby="interactionHeading">
+        <h2 id="interactionHeading">Active Interactions <span class="rule-count" id="interactionCount"></span></h2>
+        <div class="rule-grid" id="interactionList"></div>
+      </section>
+      <p class="simulator-note">Indicator scores use hypothetical weights to illustrate ethical trade-offs. Open a score calculation to see its baseline, the effects of matching rules and interactions, and any shared scaling.</p>
     </div>
   </main>
 
@@ -85,7 +90,7 @@
     <div class="rule-popover-scroll">
       <div class="rule-popover-header">
         <h2 id="rulePopoverHeading">Rule Details</h2>
-        <button type="button" class="rule-popover-close" popovertarget="rulePopover" popovertargetaction="hide" aria-label="Close rule details"><span aria-hidden="true">×</span></button>
+        <button type="button" class="rule-popover-close" popovertarget="rulePopover" popovertargetaction="hide" aria-label="Close details"><span aria-hidden="true">×</span></button>
       </div>
       <div id="rulePopoverBody"></div>
     </div>
@@ -96,8 +101,8 @@
     <p>IS 201 Final Group Project · Philippine Social Assistance Distribution</p>
   </footer>
 
-  <script src="records-cache.js"></script>
-  <script src="model-data.js?v=82e682dd"></script>
-  <script src="simulator.js?v=8dcc411a"></script>
+  <script src="records-cache.js?v=20261215"></script>
+  <script src="model-data.js?v=20261215"></script>
+  <script src="simulator.js?v=20261215"></script>
 </body>
 </html>
