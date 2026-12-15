@@ -16,15 +16,19 @@ function records(baseline) {
 
 async function visit(storage, responses) {
   const context = vm.createContext({
+    AbortController,
+    clearTimeout,
+    setTimeout: (callback, ms) => setTimeout(callback, Math.min(ms, 20)),
     console: { warn() {} },
     location: { origin: 'https://sherwind.github.io' },
     localStorage: {
       getItem: key => storage.get(key) ?? null,
       setItem: (key, value) => storage.set(key, String(value))
     },
-    async fetch(url) {
+    async fetch(url, { signal } = {}) {
       const body = responses.get(url);
       if (!body) throw new TypeError('Failed to fetch');
+      if (typeof body === 'function') return body(signal);
       return { ok: true, status: 200, json: async () => body };
     }
   });
@@ -48,4 +52,15 @@ test('live records are saved and shown when a later refresh fails', async () => 
   const live = new Map([[apiUrl, records(70)], [snapshotUrl, records(80)]]);
   assert.equal(await visit(storage, live), 70);
   assert.equal(await visit(storage, new Map([[snapshotUrl, records(80)]])), 70);
+});
+
+test('a stalled API response is aborted after the timeout and the bundled snapshot shows', { timeout: 1000 }, async () => {
+  let apiSignal;
+  const stalled = signal => {
+    apiSignal = signal;
+    const body = new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason)));
+    return { ok: true, status: 200, json: () => body };
+  };
+  assert.equal(await visit(new Map(), new Map([[apiUrl, stalled], [snapshotUrl, records(80)]])), 80);
+  assert.equal(apiSignal.aborted, true);
 });
