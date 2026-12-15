@@ -21,7 +21,7 @@ Serve the folder with a local server. Opening HTML files directly from File Expl
 ### Run tests and record checks (requires Node.js)
 
 ```bash
-node --test tests/
+node --test tests/*.cjs
 node scripts/check-records.mjs data/records-snapshot.json
 ```
 
