@@ -93,16 +93,17 @@
       "author": "Carlo",
       "name": "Fairness",
       "area": "Equity and Social Justice",
-      "description": "Measures the extent to which social assistance is distributed equitably to eligible beneficiaries.",
-      "interpretation": "A higher score indicates a fairer and more inclusive social assistance system.",
+      "description": "Measures the extent to which social assistance is distributed equitably to eligible households, without wrongful exclusion or bias.",
+      "interpretation": "A higher score indicates a more equitable distribution of social assistance, in which eligible beneficiaries are fairly identified and served. A lower score indicates greater risk of exclusion error and unequal treatment.",
       "baseline": 50,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "fionna"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "fionna"
     },
-    "revision": 1,
-    "updated": "2026-12-06T10:09:56+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:57:44+00:00"
   },
   {
     "id": "3f3d337a-414d-436e-a316-6e669b8e647f",
@@ -112,15 +113,16 @@
       "name": "Efficiency",
       "area": "Computing and Sustainability",
       "description": "Measures the ability of the system to determine eligibility and distribute social assistance in a timely and resource-efficient manner",
-      "interpretation": "A higher score indicates a faster and more resource-efficient social assistance system.",
+      "interpretation": "A higher score indicates that the system processes and disburses assistance promptly and with minimal resource waste, demonstrating accountability to both the public that funds it and the beneficiaries who depend on it. A lower score indicates delays and a lack of urgency in service delivery, which reflects weaker stewardship of public resources and diminished regard for the time-sensitive needs of beneficiaries.",
       "baseline": 50,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "fionna"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "fionna"
     },
-    "revision": 1,
-    "updated": "2026-12-06T10:13:27+00:00"
+    "revision": 3,
+    "updated": "2026-12-15T16:00:12+00:00"
   },
   {
     "id": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
@@ -154,7 +156,7 @@
     "data": {
       "author": "Carlo",
       "name": "Data Collection",
-      "description": "Minimum Necessary data",
+      "description": "How much information are to be required from the applicants.",
       "options": [
         {
           "label": "Extensive Data Collection",
@@ -166,12 +168,13 @@
         }
       ],
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "fionna"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "fionna"
     },
-    "revision": 1,
-    "updated": "2026-12-06T11:35:58+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:51:44+00:00"
   },
   {
     "id": "04a08cea-704e-42d8-a34e-e06be30db7ca",
@@ -263,16 +266,17 @@
       "author": "Carlo",
       "name": "Data Privacy and Protection",
       "area": "Privacy, Data, and Digital Rights",
-      "description": "description",
-      "interpretation": "interpretation",
+      "description": "Measures how well the program limits, secures and governs the personal data it collects from applicants and beneficiaries.",
+      "interpretation": "Higher scores indicate less personal data collected, stronger safeguards and lower risk of misuse or breach. Lower scores indicate wider data collection or sharing and weaker protection of beneficiaries' personal information.",
       "baseline": 50,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-06T11:49:16+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:16:20+00:00"
   },
   {
     "id": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
@@ -281,8 +285,8 @@
       "author": "Carlo",
       "name": "Sustainability",
       "area": "Computing and Sustainability",
-      "description": "Controls how often cash assistance is released—from recurring cycles (Monthly, Quarterly, Yearly) to single crisis payouts (One-Time)—balancing steady family support against operational cost and budget longevity.",
-      "interpretation": "A higher Sustainability score means the aid program can last for years by keeping costs low and pacing payouts evenly so families get steady help to stand on their own.\n\nA lower Sustainability score means the program will quickly run out of money, either from heavy processing fees during frequent payouts or from one-off handouts that drain the budget without lasting impact.",
+      "description": "Measures whether the social assistance program can maintain long-term funding, manageable administrative costs, and lasting improvements in household self-reliance without depleting its budget.",
+      "interpretation": "A higher Sustainability score means the program stays financially viable over time while helping families build lasting self-reliance. A lower Sustainability score means funds are drained too quickly, leaving the program unable to sustain support or create long-term impact.",
       "baseline": 50,
       "contributors": [
         "Carlo",
@@ -290,8 +294,8 @@
       ],
       "updatedBy": "Tom"
     },
-    "revision": 3,
-    "updated": "2026-12-08T16:01:04+00:00"
+    "revision": 5,
+    "updated": "2026-12-14T21:39:29+00:00"
   },
   {
     "id": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
@@ -300,16 +304,17 @@
       "author": "Carlo",
       "name": "Accuracy of Beneficiary Identification",
       "area": "Technology Governance and Responsible Innovation",
-      "description": "accuracy",
-      "interpretation": "interpretation",
+      "description": "Measures how correctly the program includes eligible households and leaves out ineligible ones.",
+      "interpretation": "Higher scores indicate fewer inclusion and exclusion errors in who receives assistance. Lower scores indicate more eligible households wrongly left out or ineligible ones wrongly paid.",
       "baseline": 50,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-06T11:50:33+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:16:32+00:00"
   },
   {
     "id": "e87dab81-8672-4276-b8f5-d2fe8102ceba",
@@ -362,17 +367,18 @@
       "option": "f040dee3-4024-4643-9348-adf288073cec",
       "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
       "reason": "Electronic transaction records allow government agencies to monitor payment amounts, dates, recipients, and transaction statuses, supporting audits and investigations.",
-      "evidence": "na",
+      "evidence": "The 4Ps payment system keeps an audit trail, and straight-through digital payments \"promote transparency, as no intermediaries are involved\" (Acosta et al., 2019, pp. 7, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Transaction records are complete, accessible to authorized auditors and regularly reconciled.",
       "limitations": "Digital records alone cannot prevent corruption, and successful transfers do not necessarily prove that the intended beneficiaries accessed their funds.",
       "delta": 15,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:46:55+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:17:55+00:00"
   },
   {
     "id": "d2c9ce24-56a0-46e5-b020-c532e8292805",
@@ -383,17 +389,18 @@
       "option": "f040dee3-4024-4643-9348-adf288073cec",
       "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
       "reason": "Digital distribution requires processing and potentially sharing beneficiaries' identification and financial information with payment service providers, increasing exposure to privacy and cybersecurity risks.",
-      "evidence": "na",
+      "evidence": "The Data Privacy Act requires agencies that share personal data with processors such as banks to bind them by contract and keep security safeguards in place (RA 10173, Secs. 14 and 20), and the World Bank note calls for harmonizing beneficiary data across DSWD, Land Bank of the Philippines and financial conduits (Acosta et al., 2019, p. 15). Data Privacy Act of 2012, Republic Act No. 10173 (2012) (Phil.), Secs. 14 and 20. https://www.privacy.gov.ph/data-privacy-act/ Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "External financial service providers process beneficiary information, creating additional data exposure.",
       "limitations": "Encryption, restricted access, and data minimization may make digital distribution safer that traditional paper-based processes.",
       "delta": -5,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:49:30+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:19:21+00:00"
   },
   {
     "id": "14981be8-af59-4312-a9b1-3f110a04629a",
@@ -404,17 +411,18 @@
       "option": "f040dee3-4024-4643-9348-adf288073cec",
       "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
       "reason": "Digital distribution can accommodate increasing numbers of beneficiaries without proportionally increasing physical payout facilities and personnel requirements.",
-      "evidence": "na",
+      "evidence": "Over-the-counter payouts cost PHP 14 to 50 per transaction, while straight-through digital payment has the lowest processing cost (Acosta et al., 2019, pp. 4, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Digital infrastructure, technical support and maintenance funding can be sustained.",
       "limitations": "Dependence on electricity, telecommunications, and payment service providers may affect continuity during disasters or prolonged outages.",
       "delta": 10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:52:11+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:19:37+00:00"
   },
   {
     "id": "69c7f805-aa97-4fa8-a054-f786797614ad",
@@ -425,17 +433,18 @@
       "option": "f040dee3-4024-4643-9348-adf288073cec",
       "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
       "reason": "Verified account information and digital identity authentication help ensure that payments are transferred to the intended beneficiaries.",
-      "evidence": "na",
+      "evidence": "With the national ID, payment recipients can \"easily prove their identity\", and PhilSys is expected to reduce fraud and leakages in DSWD programs (Elfayez, 2022). Elfayez, F. (2022, March 31). A digital Philippines: Leveraging ID for a digital social protection delivery. World Bank Blogs. https://blogs.worldbank.org/en/eastasiapacific/digital-philippines-leveraging-id-digital-social-protection-delivery",
       "assumptions": "Financial accounts are properly verified and linked to the correct beneficiary records.",
       "limitations": "Incorrect account information, identity theft and outdated records may still result in erroneous payments.",
       "delta": 10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:54:09+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:19:49+00:00"
   },
   {
     "id": "6cc3c6a9-09a2-4573-9714-15a0adadedd6",
@@ -446,17 +455,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
       "reason": "Physical cash distribution allows individuals without access to digital financial services to receive assistance directly.",
-      "evidence": "na",
+      "evidence": "Distance is a barrier for 41 percent of the unbanked and lack of ID for 45 percent, so over-the-counter cash payouts reach people without accounts (Acosta et al., 2019, p. 8). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Physical payout centers are available and reasonably accessible to beneficiaries",
       "limitations": "Transportation requirements, long queues and mobility restrictions may disadvantage  senior citizens, PWD and remote communities.",
       "delta": 5,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:57:46+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:20:05+00:00"
   },
   {
     "id": "a640ea96-982b-4920-98bc-315dcdc06bf7",
@@ -467,17 +477,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
       "reason": "Physical distribution requires additional personnel, transportation, security, cash handling, and logistical arrangements.",
-      "evidence": "na",
+      "evidence": "Over-the-counter conduit fees ran PHP 24 to 75 per transaction, and each payout needs reconciliation by roving bookkeepers (Acosta et al., 2019, pp. 5–7). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Large numbers of beneficiaries require simultaneous or scheduled physical payouts",
       "limitations": "Efficient community-based distribution and digital administrative support may reduce operational costs and processing delays.",
       "delta": -15,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T09:59:36+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:20:19+00:00"
   },
   {
     "id": "dff7093d-8154-49ec-ae2c-de63127104cb",
@@ -488,17 +499,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
       "reason": "Reliance on manually prepared documents and acknowledgement receipts may make payment monitoring and auditing more difficult.",
-      "evidence": "na",
+      "evidence": "Liquidation of over-the-counter payouts relies on reconciling conduit reports, bookkeepers' records and signed paper acknowledgement receipts (Acosta et al., 2019, pp. 6–7). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Physical payouts rely primarily on manually maintained transaction records.",
       "limitations": "Electronic recording of physical payouts, independent audits and standardized acknowledgement receipts may improve transparency and accountability.",
       "delta": -10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:02:09+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:20:34+00:00"
   },
   {
     "id": "561ae115-9848-41c2-98bc-4cfcd5571c0c",
@@ -509,17 +521,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
       "reason": "Direct government distribution may reduce the need to share beneficiaries' personal and financial information with external payment service providers.",
-      "evidence": "na",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight. 4Ps cash payouts also go through external payment conduits (Acosta et al., 2019, p. 5), so this weight rests on the assumption that beneficiary data stays with government offices. Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Beneficiary information remains within authorized government offices, with limited external disclosure and secure recordkeeping.",
       "limitations": "Paper records may still be lost, stolen, or improperly disclosed. Publicly displayed beneficiary lists and unsecured payout documents may compromise privacy.",
       "delta": 5,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:04:29+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:20:48+00:00"
   },
   {
     "id": "88ecc810-eff4-478d-b0f8-f245f6cd9f38",
@@ -530,17 +543,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
       "reason": "Repeated physical payouts require recurring expenditure on transportation, personnel, security and distribution facilities, making expansion more resource-intensive.",
-      "evidence": "na",
+      "evidence": "Each over-the-counter payout cycle carries per-transaction conduit fees of PHP 24 to 75 (Acosta et al., 2019, pp. 4–5). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "The program requires frequent, large-scale physical distribution.",
       "limitations": "Traditional cash distribution may remain sustainable for smaller communities or areas with limited digital infrastructure.",
       "delta": -10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:07:20+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:21:03+00:00"
   },
   {
     "id": "15b7228b-8c88-40d8-b637-21b002ee8849",
@@ -551,17 +565,18 @@
       "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
       "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
       "reason": "Face-to-face verification allows authorized personnel to examine identification documents and clarify discrepancies before releasing assistance.",
-      "evidence": "na",
+      "evidence": "At over-the-counter payouts, Municipal Links validate beneficiaries' identities and beneficiaries sign acknowledgement receipts (Acosta et al., 2019, pp. 5–6). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Payout personnel are trained and follow standardized identity verification procedures.",
       "limitations": "Forged documents, human error, impersonation and inconsistent verification may result in incorrect beneficiary identification.",
       "delta": 5,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:25:42+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:21:47+00:00"
   },
   {
     "id": "79a7fc55-b387-4375-833e-8afafd768e70",
@@ -572,17 +587,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
       "reason": "Multiple distribution options accommodate beneficiaries with different technological capabilities, financial access and personal circumstances.",
-      "evidence": "na",
+      "evidence": "In 2019, 85 percent of 4Ps households were paid by cash card and 15 percent over the counter, and straight-through payment \"can co-exist with cash disbursements\" where infrastructure is lacking (Acosta et al., 2019, pp. 4, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Beneficiaries can access an appropriate payment method without discriminatory requirements or additional restrictions.",
-      "limitations": "na",
+      "limitations": "Beneficiaries placed on the slower or costlier channel can be left worse off if channels are not assigned by need.",
       "delta": 15,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:28:22+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:22:06+00:00"
   },
   {
     "id": "cf22f7eb-b70a-41b4-bd66-3468c61a1bd1",
@@ -593,17 +609,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
       "reason": "Most transactions can be processed digitally, reducing physical distribution workload while maintaining traditional payouts for beneficiaries who need them.",
-      "evidence": "na",
+      "evidence": "With 85 percent of households on cash cards, only about 15 percent of payments carry over-the-counter conduit fees of PHP 24 to 75 per transaction (Acosta et al., 2019, pp. 4–5). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Most beneficiaries receive digital payments, while physical payouts are limited to those requiring alternatives.",
       "limitations": "Maintaining and coordinating multiple distribution methods may introduce additional administrative costs.",
       "delta": 5,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:30:33+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:22:26+00:00"
   },
   {
     "id": "e9cff06e-85f0-40ff-857f-a2b4d4f9c013",
@@ -614,17 +631,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
       "reason": "Digital payments provide electronic transaction records, while physical payouts can be recorded and reconciled through a centralized monitoring system",
-      "evidence": "na",
+      "evidence": "The 4Ps payment system keeps an audit trail across payment modes, and the note calls for one harmonized data system across DSWD, Land Bank of the Philippines and conduits (Acosta et al., 2019, pp. 7, 15). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
       "assumptions": "Both distribution channels use a centralized payment monitoring system and consistent auditing procedures.",
       "limitations": "Disconnected records, delayed reporting and inconsistent reconciliation may create opportunities for duplicate payments or unrecorded transactions.",
       "delta": 10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:37:50+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:22:41+00:00"
   },
   {
     "id": "471221d3-763c-443f-ad6f-aeeb430dea0b",
@@ -635,17 +653,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
       "reason": "Maintaining both digital and physical distribution methods may increase the number of personnel, organizations, systems and documents handling beneficiary information.",
-      "evidence": "na",
+      "evidence": "Running two channels means beneficiary data is shared across DSWD, Land Bank of the Philippines and several financial conduits (Acosta et al., 2019, p. 15), and each processor must be bound by contract and security safeguards (RA 10173, Secs. 14 and 20). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf Data Privacy Act of 2012, Republic Act No. 10173 (2012) (Phil.), Secs. 14 and 20. https://www.privacy.gov.ph/data-privacy-act/",
       "assumptions": "Multiple distribution channels create additional data-processing points and require information sharing between participating organizations.",
       "limitations": "A centralized architecture and minimal data sharing may substantially reduce the risk.",
       "delta": -10,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:40:56+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:22:54+00:00"
   },
   {
     "id": "9ed15b91-3470-407b-9533-354c1aad702d",
@@ -656,17 +675,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
       "reason": "Multiple payment channels improve long-term operational resilience by allowing assistance distribution to continue when one channel becomes unavailable.",
-      "evidence": "na",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
       "assumptions": "Digital payments remain the primary distribution method, and adequately funded physical alternatives are maintained for exceptional circumstances.",
       "limitations": "Maintaining multiple distribution channels may become financially unsustainable if both require substantial recurring resources or share the same points of failure.",
       "delta": 15,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:46:24+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:23:09+00:00"
   },
   {
     "id": "4407dfc9-c7cc-4ef3-8a42-2839f22c4327",
@@ -677,17 +697,18 @@
       "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
       "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
       "reason": "Combining digital identity verification with authorized in-person verification provides alternative methods for confirming identities and resolving discrepancies.",
-      "evidence": "na",
+      "evidence": "Identities are checked in person at over-the-counter payouts (Acosta et al., 2019, p. 5), and payment recipients can \"easily prove their identity using the national ID\" (Elfayez, 2022). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf Elfayez, F. (2022, March 31). A digital Philippines: Leveraging ID for a digital social protection delivery. World Bank Blogs. https://blogs.worldbank.org/en/eastasiapacific/digital-philippines-leveraging-id-digital-social-protection-delivery",
       "assumptions": "Both methods use the same verified beneficiary database, with unique beneficiary identifiers and coordinated payment methods.",
       "limitations": "Poor coordination between distribution channels may lead to duplicate claims, inconsistent identity records or incorrect verification.",
       "delta": 15,
       "contributors": [
-        "Carlo"
+        "Carlo",
+        "Sherwin"
       ],
-      "updatedBy": "Carlo"
+      "updatedBy": "Sherwin"
     },
-    "revision": 1,
-    "updated": "2026-12-08T10:48:35+00:00"
+    "revision": 2,
+    "updated": "2026-12-15T15:23:21+00:00"
   },
   {
     "id": "2d9a6014-037a-4eb2-a38c-85da235bbde1",
@@ -751,27 +772,6 @@
     },
     "revision": 1,
     "updated": "2026-12-08T13:32:10+00:00"
-  },
-  {
-    "id": "06b7e237-cc06-4560-89ca-1c3080986daa",
-    "kind": "rules",
-    "data": {
-      "author": "s3an_xx",
-      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
-      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
-      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
-      "reason": "Limited explanations make it difficult for eligible applicants to identify errors and challenge incorrect eligibility decisions. This increases the risk of unfair exclusion from social assistance, particularly among vulnerable individuals.",
-      "evidence": "Lindert et al. (2020). Sourcebook on the foundations of social protection delivery systems. World Bank.",
-      "assumptions": "Applicants rely primarily on official decision notices to understand their eligibility results and determine whether a decision should be challenged.",
-      "limitations": "The model does not account for alternative grievance mechanisms, informal assistance, or independent investigations that may help applicants correct erroneous decisions.",
-      "delta": -10,
-      "contributors": [
-        "s3an_xx"
-      ],
-      "updatedBy": "s3an_xx"
-    },
-    "revision": 1,
-    "updated": "2026-12-08T13:33:39+00:00"
   },
   {
     "id": "4f443c4d-57f4-409b-bdee-cd2894679a0e",
@@ -845,7 +845,7 @@
       "option": "ba827932-8e8b-4df6-83f2-353c20273150",
       "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
       "reason": "Pacing disbursements four times a year keeps transaction fees and administrative workload manageable while providing steady, predictable support that helps families build long-term self-reliance.",
-      "evidence": "DSWD's revised AICS guidelines enforce a once-every-quarter availment limit on recurring food and outpatient medical aid to prevent premature budget depletion while sustaining vulnerable households across the fiscal year.\n\nhttps://dswd-file-assets.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/11/MC-No.-20-S-2025.pdf#page=5](https://dswd-file-assets.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/11/MC-No.-20-S-2025.pdf#page=5",
+      "evidence": "Department of Social Welfare and Development. (2025). Amendment to Memorandum Circular No. 16, Series of 2022 (Memorandum Circular No. 20, s. 2025). https://dswd-file-assets.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/11/MC-No.-20-S-2025.pdf",
       "assumptions": "Program budgets are released on schedule across all four quarters and beneficiaries have reliable access to payout channels.",
       "limitations": "Households hit by sudden emergencies between quarterly cycles may still experience temporary cash-flow gaps.",
       "delta": 15,
@@ -854,8 +854,8 @@
       ],
       "updatedBy": "Tom"
     },
-    "revision": 1,
-    "updated": "2026-12-08T16:19:33+00:00"
+    "revision": 2,
+    "updated": "2026-12-14T21:20:21+00:00"
   },
   {
     "id": "8bd1fecf-66e8-4985-90d4-9efe65c68d97",
@@ -1073,7 +1073,7 @@
     "data": {
       "author": "Tom",
       "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
-      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
       "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
       "reason": "Giving cash only once a year leaves poor families without help for 11 months, forcing them to borrow money for daily food and school costs.",
       "evidence": "Section 2 and Section 7 of Republic Act No. 11310 structure 4Ps grants around recurring monthly health and school needs (10 to 12 months per year) specifically because once-a-year aid does not match everyday household bills (Pantawid Pamilyang Pilipino Program [4Ps] Act, 2019).",
@@ -1085,8 +1085,8 @@
       ],
       "updatedBy": "Tom"
     },
-    "revision": 1,
-    "updated": "2026-12-09T03:22:41+00:00"
+    "revision": 2,
+    "updated": "2026-12-14T21:50:40+00:00"
   },
   {
     "id": "50821d42-28ac-4dfd-8af7-559f8c0bd71d",
@@ -1241,7 +1241,7 @@
     "data": {
       "author": "Tom",
       "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
-      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
       "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
       "reason": "Running a payout only once a year gives citizens and auditors fewer chances to spot missing funds, ghost beneficiaries, or payout errors.",
       "evidence": "World Bank social protection delivery guidelines note that infrequent, once-a-year administrative cycles weaken continuous monitoring and delay grievance resolution compared to regular programs (Lindert et al., 2020, Chapter 8).",
@@ -1253,8 +1253,8 @@
       ],
       "updatedBy": "Tom"
     },
-    "revision": 1,
-    "updated": "2026-12-09T03:53:07+00:00"
+    "revision": 2,
+    "updated": "2026-12-14T21:52:46+00:00"
   },
   {
     "id": "78943ab8-cfe8-40e0-ba1d-233bcb9c15cf",
