@@ -19,6 +19,7 @@ function modelFromRecords(records) {
   if (!variables.size || !indicators.size) return null;
 
   const rules = [];
+  const interactionsByKey = new Map();
   for (const record of records) {
     if (!record?.data || !['rules', 'interactions'].includes(record.kind)) continue;
     const data = record.data;
@@ -31,7 +32,40 @@ function modelFromRecords(records) {
         conditions.some(condition => !variables.get(condition?.variable)?.options.some(
           choice => choice.id === condition.option
         )) || new Set(conditions.map(condition => condition.variable)).size !== conditions.length) continue;
-    rules.push({ ...data, kind: record.kind, conditions, delta: Number(delta) });
+
+    const entry = {
+      ...data,
+      id: record.id,
+      kind: record.kind,
+      updated: record.updated,
+      conditions,
+      delta: Number(delta)
+    };
+
+    if (record.kind === 'interactions') {
+      const pairKey = conditions
+        .map(({ variable: varId, option: optId }) => `${varId}:${optId}`)
+        .sort()
+        .join('|');
+      const key = `${pairKey}->${indicator}`;
+      const existing = interactionsByKey.get(key);
+      if (existing) {
+        const existingTime = Date.parse(existing.entry.updated || '');
+        const nextTime = Date.parse(entry.updated || '');
+        const keepNext = Number.isFinite(nextTime) && (!Number.isFinite(existingTime) || nextTime >= existingTime);
+        if (keepNext) {
+          console.warn(`Skipping older duplicate or mirror interaction ${existing.entry.id ?? '(no id)'} in favor of ${entry.id ?? '(no id)'} (${key}).`);
+          rules[existing.index] = entry;
+          interactionsByKey.set(key, { index: existing.index, entry });
+        } else {
+          console.warn(`Skipping duplicate or mirror interaction ${entry.id ?? '(no id)'} in favor of ${existing.entry.id ?? '(no id)'} (${key}).`);
+        }
+        continue;
+      }
+      interactionsByKey.set(key, { index: rules.length, entry });
+    }
+
+    rules.push(entry);
   }
 
   return { variables, indicators, rules };
@@ -86,8 +120,11 @@ async function loadModel() {
   try {
     return await refreshModel();
   } catch (error) {
-    if (!cachedModel) throw error;
-    console.warn('Showing the saved model because fresh records could not be loaded:', error.message);
-    return cachedModel;
+    if (cachedModel) {
+      console.warn('Showing the saved model because fresh records could not be loaded:', error.message);
+      return cachedModel;
+    }
+    console.warn('Fresh records and local cache were unavailable; loading bundled snapshot:', error.message);
+    return loadBundledModel();
   }
 }

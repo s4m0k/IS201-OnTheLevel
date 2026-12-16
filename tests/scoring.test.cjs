@@ -4,7 +4,12 @@ const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
 
-const context = vm.createContext({});
+const warnings = [];
+const context = vm.createContext({
+  console: {
+    warn: message => warnings.push(String(message))
+  }
+});
 const source = fs.readFileSync(path.join(__dirname, '..', 'model-data.js'), 'utf8');
 vm.runInContext(source, context, { filename: 'model-data.js' });
 const scoreModel = vm.runInContext('scoreModel', context);
@@ -143,4 +148,66 @@ test('interaction adjustments count toward upper and lower global scaling', () =
     assert.equal(results.get('target').score, delta > 0 ? 100 : 0);
     assert.equal(results.get('other').score, 56.25);
   }
+});
+
+test('mirror interaction pair on the same indicator counts once and keeps the newest record', () => {
+  warnings.length = 0;
+  const options = [{ id: 'on', label: 'On' }];
+  const { indicators, rules } = modelFromRecords([
+    { id: 'a', kind: 'variables', data: { options } },
+    { id: 'b', kind: 'variables', data: { options } },
+    { id: 'fairness', kind: 'indicators', data: { baseline: 50 } },
+    {
+      id: 'older',
+      kind: 'interactions',
+      updated: '2026-12-14T10:00:00+00:00',
+      data: { variable: 'a', option: 'on', variable2: 'b', option2: 'on', indicator: 'fairness', delta: -10 }
+    },
+    {
+      id: 'newer',
+      kind: 'interactions',
+      updated: '2026-12-14T12:00:00+00:00',
+      data: { variable: 'b', option: 'on', variable2: 'a', option2: 'on', indicator: 'fairness', delta: -15 }
+    }
+  ]);
+
+  const selections = new Map([['a', 'on'], ['b', 'on']]);
+  const { results, activeRules } = scoreModel(indicators, rules, selections);
+  assert.equal(rules.length, 1);
+  assert.equal(activeRules.length, 1);
+  assert.equal(rules[0].id, 'newer');
+  assert.equal(results.get('fairness').score, 35);
+  assert.equal(warnings.length, 1);
+  assert.match(warnings[0], /older/);
+});
+
+test('reversed interaction pair targeting a different indicator counts both', () => {
+  warnings.length = 0;
+  const options = [{ id: 'on', label: 'On' }];
+  const { indicators, rules } = modelFromRecords([
+    { id: 'a', kind: 'variables', data: { options } },
+    { id: 'b', kind: 'variables', data: { options } },
+    { id: 'fairness', kind: 'indicators', data: { baseline: 50 } },
+    { id: 'accuracy', kind: 'indicators', data: { baseline: 50 } },
+    {
+      id: 'first',
+      kind: 'interactions',
+      updated: '2026-12-14T10:00:00+00:00',
+      data: { variable: 'a', option: 'on', variable2: 'b', option2: 'on', indicator: 'fairness', delta: -15 }
+    },
+    {
+      id: 'second',
+      kind: 'interactions',
+      updated: '2026-12-14T12:00:00+00:00',
+      data: { variable: 'b', option: 'on', variable2: 'a', option2: 'on', indicator: 'accuracy', delta: -5 }
+    }
+  ]);
+
+  const selections = new Map([['a', 'on'], ['b', 'on']]);
+  const { results, activeRules } = scoreModel(indicators, rules, selections);
+  assert.equal(rules.length, 2);
+  assert.equal(activeRules.length, 2);
+  assert.equal(results.get('fairness').score, 35);
+  assert.equal(results.get('accuracy').score, 45);
+  assert.equal(warnings.length, 0);
 });

@@ -1,0 +1,2182 @@
+[
+  {
+    "id": "019b83b8-ba19-4edf-8b93-e0f098881d50",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Data Validation",
+      "description": "How to verify and update household information to assess eligibility for social assistance.",
+      "options": [
+        {
+          "label": "Existing Records",
+          "id": "fd8a4a7b-8bec-4f2c-9994-d85c814a1bfd"
+        },
+        {
+          "label": "Periodic Validation",
+          "id": "80ede976-6ee2-4fa1-86a0-e4a131eddf09"
+        },
+        {
+          "label": "Continuous Validation",
+          "id": "3f4b5f1a-d3ac-4a48-9ae9-149f2042c312"
+        }
+      ],
+      "contributors": [
+        "Carlo"
+      ],
+      "updatedBy": "Carlo"
+    },
+    "revision": 1,
+    "updated": "2026-12-06T09:55:42+00:00"
+  },
+  {
+    "id": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Eligibility Decision Mechanism",
+      "description": "How to assess whether an applicant qualifies for social assistance.",
+      "options": [
+        {
+          "label": "Fully automated",
+          "id": "4e068445-56c8-4bad-aff7-3c0ff2523ecd"
+        },
+        {
+          "label": "Semi-automated",
+          "id": "d0b10910-1ebe-4da6-bc59-cd97c64cc144"
+        },
+        {
+          "label": "Human-Led",
+          "id": "4441e740-b208-411c-8623-e21ec2041ef0"
+        }
+      ],
+      "contributors": [
+        "Carlo"
+      ],
+      "updatedBy": "Carlo"
+    },
+    "revision": 1,
+    "updated": "2026-12-06T10:00:49+00:00"
+  },
+  {
+    "id": "5b1001ce-7b24-4011-9812-5aaa30145387",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Benefit Distribution Method",
+      "description": "How qualified beneficiaries receive financial assistance",
+      "options": [
+        {
+          "label": "Digital Only",
+          "id": "f040dee3-4024-4643-9348-adf288073cec"
+        },
+        {
+          "label": "Traditional Cash Distribution",
+          "id": "fe520157-aab4-4d0c-9b80-5da380d5a218"
+        },
+        {
+          "label": "Hybrid Distribution",
+          "id": "6450fdcd-a340-4ddf-a3eb-27097231e43e"
+        }
+      ],
+      "contributors": [
+        "Carlo"
+      ],
+      "updatedBy": "Carlo"
+    },
+    "revision": 1,
+    "updated": "2026-12-06T10:03:29+00:00"
+  },
+  {
+    "id": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Fairness",
+      "area": "Equity and Social Justice",
+      "description": "Measures the extent to which social assistance is distributed equitably to eligible households, without wrongful exclusion or bias.",
+      "interpretation": "A higher score indicates a more equitable distribution of social assistance, in which eligible beneficiaries are fairly identified and served. A lower score indicates greater risk of exclusion error and unequal treatment.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "fionna"
+      ],
+      "updatedBy": "fionna"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:57:44+00:00"
+  },
+  {
+    "id": "3f3d337a-414d-436e-a316-6e669b8e647f",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Efficiency",
+      "area": "Computing and Sustainability",
+      "description": "Measures the ability of the system to determine eligibility and distribute social assistance in a timely and resource-efficient manner",
+      "interpretation": "A higher score indicates that the system processes and disburses assistance promptly and with minimal resource waste, demonstrating accountability to both the public that funds it and the beneficiaries who depend on it. A lower score indicates delays and a lack of urgency in service delivery, which reflects weaker stewardship of public resources and diminished regard for the time-sensitive needs of beneficiaries.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "fionna"
+      ],
+      "updatedBy": "fionna"
+    },
+    "revision": 3,
+    "updated": "2026-12-15T16:00:12+00:00"
+  },
+  {
+    "id": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Transparency and Appeals",
+      "description": "Determines how decisions are communicated and how applicants can challenge or correct erroneous decisions.",
+      "options": [
+        {
+          "label": "Limited Explanation",
+          "id": "219619c1-ca40-4447-8fab-cd9a6f966bab"
+        },
+        {
+          "label": "Transparent Decision with Appeals",
+          "id": "7d1f7476-097d-46b2-807b-8d5958198e35"
+        }
+      ],
+      "contributors": [
+        "Carlo",
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 3,
+    "updated": "2026-12-08T11:04:10+00:00"
+  },
+  {
+    "id": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Data Collection",
+      "description": "How much information are to be required from the applicants.",
+      "options": [
+        {
+          "label": "Extensive Data Collection",
+          "id": "a61dc14e-9293-449a-8990-7b6cdd1b8530"
+        },
+        {
+          "label": "Minimal Data Collection",
+          "id": "1e7514ff-ad51-477b-8384-70a456e98fc8"
+        }
+      ],
+      "contributors": [
+        "Carlo",
+        "fionna"
+      ],
+      "updatedBy": "fionna"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:51:44+00:00"
+  },
+  {
+    "id": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Human Oversight",
+      "description": "How many eligibility decisions a person reviews before they stand.",
+      "options": [
+        {
+          "label": "Limited Review",
+          "id": "814f2d93-a45a-4442-9438-507ae57d88d3"
+        },
+        {
+          "label": "Risk-based Review",
+          "id": "70b2c2a5-5d91-478f-b357-625b2ddef952"
+        },
+        {
+          "label": "Mandatory Review",
+          "id": "3173a591-8a47-41be-8bf2-5503c7794d70"
+        }
+      ],
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-14T13:31:07+00:00"
+  },
+  {
+    "id": "19c386e2-df51-434b-8532-e404ec6e3deb",
+    "kind": "variables",
+    "data": {
+      "author": "Carlo",
+      "name": "Frequency of Distribution",
+      "description": "Decides whether aid is released on a regular schedule (monthly, quarterly, yearly) or as a one-time payout, affecting family stability, staff workload, and fairness.",
+      "options": [
+        {
+          "label": "Monthly",
+          "id": "559ce9c1-11bb-44df-b0c7-c7a71295d217"
+        },
+        {
+          "label": "Quarterly",
+          "id": "ba827932-8e8b-4df6-83f2-353c20273150"
+        },
+        {
+          "label": "Yearly",
+          "id": "56f3af1a-8583-4626-8e38-35b9457864e1"
+        },
+        {
+          "label": "One-Time",
+          "id": "0033576a-167e-4220-abb9-cdec3a32fb01"
+        }
+      ],
+      "contributors": [
+        "Carlo",
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 2,
+    "updated": "2026-12-06T12:35:28+00:00"
+  },
+  {
+    "id": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Transparency and Accountability",
+      "area": "Technology Governance and Responsible Innovation",
+      "description": "Measures the extent to which social assistance decisions are clearly communicated, documented, reviewable, and open to challenge or correction, while ensuring that responsible authorities are held accountable.",
+      "interpretation": "Higher scores indicate clearer explanations of eligibility decisions, stronger accountability, and effective mechanisms for reviewing and appealing incorrect decisions. Lower scores indicate limited transparency, weak accountability, and difficulty in challenging or correcting decisions.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 3,
+    "updated": "2026-12-08T13:25:44+00:00"
+  },
+  {
+    "id": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Data Privacy and Protection",
+      "area": "Privacy, Data, and Digital Rights",
+      "description": "Measures how well the program limits, secures and governs the personal data it collects from applicants and beneficiaries.",
+      "interpretation": "Higher scores indicate less personal data collected, stronger safeguards and lower risk of misuse or breach. Lower scores indicate wider data collection or sharing and weaker protection of beneficiaries' personal information.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:16:20+00:00"
+  },
+  {
+    "id": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Sustainability",
+      "area": "Computing and Sustainability",
+      "description": "Measures whether the social assistance program can maintain long-term funding, manageable administrative costs, and lasting improvements in household self-reliance without depleting its budget.",
+      "interpretation": "A higher Sustainability score means the program stays financially viable over time while helping families build lasting self-reliance. A lower Sustainability score means funds are drained too quickly, leaving the program unable to sustain support or create long-term impact.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 5,
+    "updated": "2026-12-14T21:39:29+00:00"
+  },
+  {
+    "id": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+    "kind": "indicators",
+    "data": {
+      "author": "Carlo",
+      "name": "Accuracy of Beneficiary Identification",
+      "area": "Technology Governance and Responsible Innovation",
+      "description": "Measures how correctly the program includes eligible households and leaves out ineligible ones.",
+      "interpretation": "Higher scores indicate fewer inclusion and exclusion errors in who receives assistance. Lower scores indicate more eligible households wrongly left out or ineligible ones wrongly paid.",
+      "baseline": 50,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:16:32+00:00"
+  },
+  {
+    "id": "e87dab81-8672-4276-b8f5-d2fe8102ceba",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Beneficiaries without financial accounts, digital literacy or accessible withdrawal facilities may experience difficulty receiving assistance",
+      "evidence": "Only 34% of Filipino adults in the poorest 40% own a financial account according to BSP's financial inclusion baseline.\n\nhttps://www.bsp.gov.ph/Inclusive%20Finance/NSFE/National%20Strategy%20for%20Financial%20Education%202026-2032.pdf#page=18",
+      "assumptions": "Beneficiaries must access digital payments without a traditional cash alternative.",
+      "limitations": "Digital-only benefit distribution risks excluding people who lack hands-on onboarding support and accessible cash-out facilities.",
+      "delta": -15,
+      "contributors": [
+        "Carlo"
+      ],
+      "updatedBy": "Carlo"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T09:40:05+00:00"
+  },
+  {
+    "id": "a5376c7d-d624-4453-9e49-350f747bc6f5",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Digital transfers reduce physical cash handling, manual payout procedures and administrative workload.",
+      "evidence": "During COVID-19 assistance distribution, average travel and waiting time decreased from 170.3 minutes for manual payments to 126.6 minutes for digital payments.\n\nhttps://blogs.worldbank.org/en/eastasiapacific/digital-philippines-leveraging-id-digital-social-protection-delivery",
+      "assumptions": "Reliable digital payment infrastructure is already operational.",
+      "limitations": "Transaction failures, system outages, and payment processing fees may reduce efficiency gains.",
+      "delta": 15,
+      "contributors": [
+        "Carlo"
+      ],
+      "updatedBy": "Carlo"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T09:44:05+00:00"
+  },
+  {
+    "id": "8a7c2580-0067-4d0c-8a28-c907820fdea6",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Electronic transaction records allow government agencies to monitor payment amounts, dates, recipients, and transaction statuses, supporting audits and investigations.",
+      "evidence": "The 4Ps payment system keeps an audit trail, and straight-through digital payments \"promote transparency, as no intermediaries are involved\" (Acosta et al., 2019, pp. 7, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Transaction records are complete, accessible to authorized auditors and regularly reconciled.",
+      "limitations": "Digital records alone cannot prevent corruption, and successful transfers do not necessarily prove that the intended beneficiaries accessed their funds.",
+      "delta": 15,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:17:55+00:00"
+  },
+  {
+    "id": "d2c9ce24-56a0-46e5-b020-c532e8292805",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Digital distribution requires processing and potentially sharing beneficiaries' identification and financial information with payment service providers, increasing exposure to privacy and cybersecurity risks.",
+      "evidence": "The Data Privacy Act requires agencies that share personal data with processors such as banks to bind them by contract and keep security safeguards in place (RA 10173, Secs. 14 and 20), and the World Bank note calls for harmonizing beneficiary data across DSWD, Land Bank of the Philippines and financial conduits (Acosta et al., 2019, p. 15). Data Privacy Act of 2012, Republic Act No. 10173 (2012) (Phil.), Secs. 14 and 20. https://www.privacy.gov.ph/data-privacy-act/ Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "External financial service providers process beneficiary information, creating additional data exposure.",
+      "limitations": "Encryption, restricted access, and data minimization may make digital distribution safer that traditional paper-based processes.",
+      "delta": -5,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:19:21+00:00"
+  },
+  {
+    "id": "14981be8-af59-4312-a9b1-3f110a04629a",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Digital distribution can accommodate increasing numbers of beneficiaries without proportionally increasing physical payout facilities and personnel requirements.",
+      "evidence": "Over-the-counter payouts cost PHP 14 to 50 per transaction, while straight-through digital payment has the lowest processing cost (Acosta et al., 2019, pp. 4, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Digital infrastructure, technical support and maintenance funding can be sustained.",
+      "limitations": "Dependence on electricity, telecommunications, and payment service providers may affect continuity during disasters or prolonged outages.",
+      "delta": 10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:19:37+00:00"
+  },
+  {
+    "id": "69c7f805-aa97-4fa8-a054-f786797614ad",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "f040dee3-4024-4643-9348-adf288073cec",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Verified account information and digital identity authentication help ensure that payments are transferred to the intended beneficiaries.",
+      "evidence": "With the national ID, payment recipients can \"easily prove their identity\", and PhilSys is expected to reduce fraud and leakages in DSWD programs (Elfayez, 2022). Elfayez, F. (2022, March 31). A digital Philippines: Leveraging ID for a digital social protection delivery. World Bank Blogs. https://blogs.worldbank.org/en/eastasiapacific/digital-philippines-leveraging-id-digital-social-protection-delivery",
+      "assumptions": "Financial accounts are properly verified and linked to the correct beneficiary records.",
+      "limitations": "Incorrect account information, identity theft and outdated records may still result in erroneous payments.",
+      "delta": 10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:19:49+00:00"
+  },
+  {
+    "id": "6cc3c6a9-09a2-4573-9714-15a0adadedd6",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Physical cash distribution allows individuals without access to digital financial services to receive assistance directly.",
+      "evidence": "Distance is a barrier for 41 percent of the unbanked and lack of ID for 45 percent, so over-the-counter cash payouts reach people without accounts (Acosta et al., 2019, p. 8). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Physical payout centers are available and reasonably accessible to beneficiaries",
+      "limitations": "Transportation requirements, long queues and mobility restrictions may disadvantage  senior citizens, PWD and remote communities.",
+      "delta": 5,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:20:05+00:00"
+  },
+  {
+    "id": "a640ea96-982b-4920-98bc-315dcdc06bf7",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Physical distribution requires additional personnel, transportation, security, cash handling, and logistical arrangements.",
+      "evidence": "Over-the-counter conduit fees ran PHP 24 to 75 per transaction, and each payout needs reconciliation by roving bookkeepers (Acosta et al., 2019, pp. 5–7). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Large numbers of beneficiaries require simultaneous or scheduled physical payouts",
+      "limitations": "Efficient community-based distribution and digital administrative support may reduce operational costs and processing delays.",
+      "delta": -15,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:20:19+00:00"
+  },
+  {
+    "id": "dff7093d-8154-49ec-ae2c-de63127104cb",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Reliance on manually prepared documents and acknowledgement receipts may make payment monitoring and auditing more difficult.",
+      "evidence": "Liquidation of over-the-counter payouts relies on reconciling conduit reports, bookkeepers' records and signed paper acknowledgement receipts (Acosta et al., 2019, pp. 6–7). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Physical payouts rely primarily on manually maintained transaction records.",
+      "limitations": "Electronic recording of physical payouts, independent audits and standardized acknowledgement receipts may improve transparency and accountability.",
+      "delta": -10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:20:34+00:00"
+  },
+  {
+    "id": "561ae115-9848-41c2-98bc-4cfcd5571c0c",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Direct government distribution may reduce the need to share beneficiaries' personal and financial information with external payment service providers.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight. 4Ps cash payouts also go through external payment conduits (Acosta et al., 2019, p. 5), so this weight rests on the assumption that beneficiary data stays with government offices. Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Beneficiary information remains within authorized government offices, with limited external disclosure and secure recordkeeping.",
+      "limitations": "Paper records may still be lost, stolen, or improperly disclosed. Publicly displayed beneficiary lists and unsecured payout documents may compromise privacy.",
+      "delta": 5,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:20:48+00:00"
+  },
+  {
+    "id": "88ecc810-eff4-478d-b0f8-f245f6cd9f38",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Repeated physical payouts require recurring expenditure on transportation, personnel, security and distribution facilities, making expansion more resource-intensive.",
+      "evidence": "Each over-the-counter payout cycle carries per-transaction conduit fees of PHP 24 to 75 (Acosta et al., 2019, pp. 4–5). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "The program requires frequent, large-scale physical distribution.",
+      "limitations": "Traditional cash distribution may remain sustainable for smaller communities or areas with limited digital infrastructure.",
+      "delta": -10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:21:03+00:00"
+  },
+  {
+    "id": "15b7228b-8c88-40d8-b637-21b002ee8849",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Face-to-face verification allows authorized personnel to examine identification documents and clarify discrepancies before releasing assistance.",
+      "evidence": "At over-the-counter payouts, Municipal Links validate beneficiaries' identities and beneficiaries sign acknowledgement receipts (Acosta et al., 2019, pp. 5–6). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Payout personnel are trained and follow standardized identity verification procedures.",
+      "limitations": "Forged documents, human error, impersonation and inconsistent verification may result in incorrect beneficiary identification.",
+      "delta": 5,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:21:47+00:00"
+  },
+  {
+    "id": "79a7fc55-b387-4375-833e-8afafd768e70",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Multiple distribution options accommodate beneficiaries with different technological capabilities, financial access and personal circumstances.",
+      "evidence": "In 2019, 85 percent of 4Ps households were paid by cash card and 15 percent over the counter, and straight-through payment \"can co-exist with cash disbursements\" where infrastructure is lacking (Acosta et al., 2019, pp. 4, 11). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Beneficiaries can access an appropriate payment method without discriminatory requirements or additional restrictions.",
+      "limitations": "Beneficiaries placed on the slower or costlier channel can be left worse off if channels are not assigned by need.",
+      "delta": 15,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:22:06+00:00"
+  },
+  {
+    "id": "cf22f7eb-b70a-41b4-bd66-3468c61a1bd1",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Most transactions can be processed digitally, reducing physical distribution workload while maintaining traditional payouts for beneficiaries who need them.",
+      "evidence": "With 85 percent of households on cash cards, only about 15 percent of payments carry over-the-counter conduit fees of PHP 24 to 75 per transaction (Acosta et al., 2019, pp. 4–5). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Most beneficiaries receive digital payments, while physical payouts are limited to those requiring alternatives.",
+      "limitations": "Maintaining and coordinating multiple distribution methods may introduce additional administrative costs.",
+      "delta": 5,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:22:26+00:00"
+  },
+  {
+    "id": "e9cff06e-85f0-40ff-857f-a2b4d4f9c013",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Digital payments provide electronic transaction records, while physical payouts can be recorded and reconciled through a centralized monitoring system",
+      "evidence": "The 4Ps payment system keeps an audit trail across payment modes, and the note calls for one harmonized data system across DSWD, Land Bank of the Philippines and conduits (Acosta et al., 2019, pp. 7, 15). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Both distribution channels use a centralized payment monitoring system and consistent auditing procedures.",
+      "limitations": "Disconnected records, delayed reporting and inconsistent reconciliation may create opportunities for duplicate payments or unrecorded transactions.",
+      "delta": 10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:22:41+00:00"
+  },
+  {
+    "id": "471221d3-763c-443f-ad6f-aeeb430dea0b",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Maintaining both digital and physical distribution methods may increase the number of personnel, organizations, systems and documents handling beneficiary information.",
+      "evidence": "Running two channels means beneficiary data is shared across DSWD, Land Bank of the Philippines and several financial conduits (Acosta et al., 2019, p. 15), and each processor must be bound by contract and security safeguards (RA 10173, Secs. 14 and 20). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf Data Privacy Act of 2012, Republic Act No. 10173 (2012) (Phil.), Secs. 14 and 20. https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "Multiple distribution channels create additional data-processing points and require information sharing between participating organizations.",
+      "limitations": "A centralized architecture and minimal data sharing may substantially reduce the risk.",
+      "delta": -10,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:22:54+00:00"
+  },
+  {
+    "id": "9ed15b91-3470-407b-9533-354c1aad702d",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Multiple payment channels improve long-term operational resilience by allowing assistance distribution to continue when one channel becomes unavailable.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "Digital payments remain the primary distribution method, and adequately funded physical alternatives are maintained for exceptional circumstances.",
+      "limitations": "Maintaining multiple distribution channels may become financially unsustainable if both require substantial recurring resources or share the same points of failure.",
+      "delta": 15,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:23:09+00:00"
+  },
+  {
+    "id": "4407dfc9-c7cc-4ef3-8a42-2839f22c4327",
+    "kind": "rules",
+    "data": {
+      "author": "Carlo",
+      "variable": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option": "6450fdcd-a340-4ddf-a3eb-27097231e43e",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Combining digital identity verification with authorized in-person verification provides alternative methods for confirming identities and resolving discrepancies.",
+      "evidence": "Identities are checked in person at over-the-counter payouts (Acosta et al., 2019, p. 5), and payment recipients can \"easily prove their identity using the national ID\" (Elfayez, 2022). Acosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf Elfayez, F. (2022, March 31). A digital Philippines: Leveraging ID for a digital social protection delivery. World Bank Blogs. https://blogs.worldbank.org/en/eastasiapacific/digital-philippines-leveraging-id-digital-social-protection-delivery",
+      "assumptions": "Both methods use the same verified beneficiary database, with unique beneficiary identifiers and coordinated payment methods.",
+      "limitations": "Poor coordination between distribution channels may lead to duplicate claims, inconsistent identity records or incorrect verification.",
+      "delta": 15,
+      "contributors": [
+        "Carlo",
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 2,
+    "updated": "2026-12-15T15:23:21+00:00"
+  },
+  {
+    "id": "2d9a6014-037a-4eb2-a38c-85da235bbde1",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Limited explanations reduce transparency and accountability because applicants may not understand why their applications were rejected. This makes it more difficult to identify errors, challenge unfair decisions, and hold responsible authorities accountable.",
+      "evidence": "Lindert, K., Karippacheril, T. G., Rodríguez Caillava, I., & Nishikawa Chávez, K. (Eds.). (2020). Sourcebook on the foundations of social protection delivery systems. World Bank.",
+      "assumptions": "Applicants receive notification of eligibility decisions but are provided with limited explanations and insufficient guidance on how to challenge or appeal those decisions.",
+      "limitations": "The model does not account for alternative complaint channels, informal assistance from government personnel, or differences in applicants’ ability to understand and challenge decisions.",
+      "delta": -15,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:28:25+00:00"
+  },
+  {
+    "id": "a5cd8efc-5032-4f8c-aee5-a0731f0422d4",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Limited explanations make it difficult for eligible applicants to identify errors and challenge incorrect eligibility decisions, potentially resulting in unfair exclusion from social assistance.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.",
+      "assumptions": "Applicants depend primarily on official decision notices to understand their eligibility results and identify possible errors.",
+      "limitations": "The model does not account for alternative grievance mechanisms, informal assistance, or independent investigations.",
+      "delta": -10,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:30:02+00:00"
+  },
+  {
+    "id": "c702eb6d-e5d9-48c0-a117-4db543e32b01",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Providing limited explanations reduces the immediate administrative effort required to prepare detailed decision notices and communicate eligibility results, allowing staff to process more applications within the same period.",
+      "evidence": "Lindert, K., Karippacheril, T. G., Rodríguez Caillava, I., & Nishikawa Chávez, K. (Eds.). (2020). Sourcebook on the foundations of social protection delivery systems. World Bank.",
+      "assumptions": "* Preparing detailed explanations requires additional staff time and administrative resources.\n* Limited explanations require less effort to prepare and communicate.\n* Efficiency gains are assessed primarily in terms of immediate administrative workload.",
+      "limitations": "The initial efficiency gains may be offset by additional inquiries, repeated applications, unresolved complaints, and subsequent investigations. The model does not quantify these long-term administrative costs.",
+      "delta": 5,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:32:10+00:00"
+  },
+  {
+    "id": "4f443c4d-57f4-409b-bdee-cd2894679a0e",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Limited explanations reduce applicants’ ability to identify and report incorrect personal information, inaccurate records, or eligibility assessment errors. Consequently, incorrect beneficiary classifications may remain unresolved.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.",
+      "assumptions": "Applicant feedback and appeals contribute to identifying and correcting errors in beneficiary records and eligibility assessments.",
+      "limitations": "Limited explanations do not directly reduce the accuracy of the initial assessment. The negative impact concerns the ability to detect and correct errors afterward.",
+      "delta": -5,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:35:14+00:00"
+  },
+  {
+    "id": "0f84c382-d6ea-4f84-87a8-f525b6860307",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Providing clear explanations of eligibility decisions and formal appeal mechanisms strengthens transparency and accountability. Applicants can understand the basis of decisions, identify potential errors, challenge incorrect outcomes, and hold responsible authorities accountable.",
+      "evidence": "Lindert, K., Karippacheril, T. G., Rodríguez Caillava, I., & Nishikawa Chávez, K. (Eds.). (2020). Sourcebook on the foundations of social protection delivery systems. World Bank.",
+      "assumptions": "Applicants receive clear and understandable explanations of eligibility decisions. Formal appeal mechanisms are available, accessible, and supported by authorized personnel who can review and correct erroneous decisions.",
+      "limitations": "The existence of transparent decision notices and appeal mechanisms does not guarantee effective accountability. Their effectiveness depends on implementation quality, staff competence, institutional independence, and timely resolution of appeals.\n\nThe +20 adjustment represents a proposed strong positive ethical impact because this option directly addresses transparency and accountability. The numerical value is illustrative, not empirically validated.",
+      "delta": 20,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:39:05+00:00"
+  },
+  {
+    "id": "63ffc514-b726-4f66-90fd-eb8a7ac9f9a5",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Transparent decisions and formal appeal mechanisms improve fairness by allowing eligible applicants to identify errors, provide additional supporting evidence, and challenge incorrect eligibility decisions. This reduces the risk of unjust exclusion from social assistance.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.",
+      "assumptions": "Applicants have equal access to appeal mechanisms, and authorized personnel conduct impartial reviews with the authority to correct erroneous decisions.",
+      "limitations": "Appeal mechanisms may not eliminate systemic biases, inconsistent eligibility criteria, or socioeconomic barriers that prevent vulnerable applicants from exercising their right to appeal.",
+      "delta": 10,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T13:42:16+00:00"
+  },
+  {
+    "id": "02453cb1-64ed-4947-b0f6-88b6de04910f",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Pacing disbursements four times a year keeps transaction fees and administrative workload manageable while providing steady, predictable support that helps families build long-term self-reliance.",
+      "evidence": "Department of Social Welfare and Development. (2025). Amendment to Memorandum Circular No. 16, Series of 2022 (Memorandum Circular No. 20, s. 2025). https://dswd-file-assets.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2025/11/MC-No.-20-S-2025.pdf",
+      "assumptions": "Program budgets are released on schedule across all four quarters and beneficiaries have reliable access to payout channels.",
+      "limitations": "Households hit by sudden emergencies between quarterly cycles may still experience temporary cash-flow gaps.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 2,
+    "updated": "2026-12-14T21:20:21+00:00"
+  },
+  {
+    "id": "8bd1fecf-66e8-4985-90d4-9efe65c68d97",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Giving aid every month covers regular food and school costs, so low-income families do not have to take out high-interest loans between payouts",
+      "evidence": "Republic Act No. 11310 structures 4Ps health and education grants on a monthly calculation basis to sustain continuous school attendance and maternal-child health compliance.\n\nhttps://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html",
+      "assumptions": "Beneficiaries receive their monthly tranches on time without banking or travel delays.",
+      "limitations": "Families in remote areas may spend too much on travel every month just to claim their cash if payout centers are far away.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T16:26:17+00:00"
+  },
+  {
+    "id": "b0339a96-88af-4ac6-acfe-b1d09f8d7675",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Sending out aid four times a year cuts down staff paperwork and bank fees while still giving families regular support.",
+      "evidence": "A World Bank study on Philippine cash transfers shows that grouping payouts into quarterly or bi-monthly batches saves processing costs and reduces staff workload.\n\nhttps://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Beneficiary checks and payroll lists are finished on time before each quarterly payout.",
+      "limitations": "Waiting for a quarterly schedule is slower during sudden disasters than releasing emergency cash right away.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:19:00+00:00"
+  },
+  {
+    "id": "3703890e-2ecb-4b2f-a979-5d2337936b2c",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Unscheduled, one-time payouts make it easier for politicians to play favorites (palakasan), pick who gets aid, and skip proper record-keeping compared to regular, scheduled programs.",
+      "evidence": "DSWD's 2024–2025 crisis aid rules and COA audit reports warn about higher risks of duplicate claims and political interference during one-off offsite ayuda payouts.\n\nDepartment of Social Welfare and Development. (2024, February 21). Guidelines in the implementation of the Ayuda sa Kapos ang Kita Program (AKAP) (Memorandum Circular No. 04, Series of 2024). https://aics.dswd.gov.ph/wp-content/uploads/2024/06/MC-No.-04-S-2024.pdf",
+      "assumptions": "One-time payouts rely on manual walk-in approvals or local endorsements instead of an automated beneficiary list.",
+      "limitations": "Strict digital tracking and banning politicians' names or logos at payout sites can lower this risk.",
+      "delta": -15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:25:37+00:00"
+  },
+  {
+    "id": "f20b30f6-cf36-49cd-bb74-f03b4e0b53f8",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Collecting basic information only once during an emergency limits how much personal data is exposed and avoids tracking families over time.",
+      "evidence": "Republic Act No. 10173 (Data Privacy Act of 2012) requires agencies to collect and keep only the personal data strictly needed for a specific\n\nData Privacy Act of 2012, Republic Act No. 10173 (2012) (Phil.). https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "Personal details collected during a one-time payout are kept secure and are not reused to track citizens across other government agencies.",
+      "limitations": "Collecting less data during a one-time payout makes it harder for agencies to audit records later or catch duplicate claims.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:28:37+00:00"
+  },
+  {
+    "id": "8081717a-3199-47e5-ae6f-0d3901887e9c",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Checking and updating beneficiary lists only once a year makes the list outdated, leaving out families who just fell into poverty while keeping households that no longer need aid.",
+      "evidence": "World Bank social protection delivery guidelines emphasize that infrequent static registry updates increase both exclusion and inclusion errors following economic or climate shocks.\n\nLindert, K., Karippacheril, T. G., Rodríguez Caillava, I., & Nishikawa Chávez, K. (Eds.). (2020). Sourcebook on the foundations of social protection delivery systems. World Bank. https://doi.org/10.1596/978-1-4648-1577-5",
+      "assumptions": "No mid-year applications or list updates happen between annual checks.",
+      "limitations": "Checking once a year keeps staff workload low when families' financial situations stay mostly the same.",
+      "delta": -15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:32:22+00:00"
+  },
+  {
+    "id": "26717eeb-a57f-446b-b3e7-c7b072c9f882",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Unplanned, one-time cash payouts quickly drain emergency funds without helping families build skills, health, or steady income to escape poverty for good.",
+      "evidence": "DSWD's AKAP guidelines (MC No. 04, s. 2024) structure the program as short-term inflation relief rather than long-term human capital investment, while Commission on Audit (COA) reviews of one-off crisis payouts flagged ₱768 million in undocumented releases and ₱397 million in duplicate payouts that speed up fund depletion.\n\nDepartment of Social Welfare and Development. (2024, February 21). Guidelines in the implementation of the Ayuda sa Kapos ang Kita Program (AKAP) (Memorandum Circular No. 04, Series of 2024). https://aics.dswd.gov.ph/wp-content/uploads/2024/06/MC-No.-04-S-2024.pdf\n\nCommission on Audit. (2024). Annual audit report on the Department of Social Welfare and Development (DSWD) for the year ended December 31, 2023. Republic of the Philippines. https://www.coa.gov.ph/reports/annual-audit-reports/",
+      "assumptions": "One-time crisis aid is handed out reactively without multi-year family coaching or livelihood training.",
+      "limitations": "One-time payouts are still needed for sudden disasters or medical emergencies, even if they do not lift families out of poverty long-term.",
+      "delta": -15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:39:49+00:00"
+  },
+  {
+    "id": "7df6bb00-ca19-462f-8e47-e2483c159411",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Running compliance checks, preparing payrolls, and sending out cash 12 times a year drives up ongoing staff costs and bank transaction fees.",
+      "evidence": "While Republic Act No. 11310 calculates 4Ps grants on a monthly basis, DSWD pays them out every two months instead of every 30 days to avoid repeating costly payroll checks and payout logistics every.\n\nAcosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019, September). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Checking beneficiary compliance and preparing payrolls still require manual or semi-automated work every cycle.",
+      "limitations": "Higher administrative costs can be partly reduced if payouts are fully automated through e-wallets or standard bank accounts.",
+      "delta": -10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-08T17:44:58+00:00"
+  },
+  {
+    "id": "9d21233b-c24b-4fd4-9dab-61675e1ec592",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Providing detailed explanations of eligibility decisions and managing formal appeals requires additional administrative effort, staff time, and resources. This may reduce the number of applications processed within a given period.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.",
+      "assumptions": "Preparing detailed decision notices, reviewing appeals, and resolving disputed eligibility decisions require additional administrative resources.",
+      "limitations": "The model does not account for potential long-term efficiency gains from fewer repeated inquiries, automated decision explanations, improved data quality, and reduced unresolved complaints.",
+      "delta": -5,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T01:48:14+00:00"
+  },
+  {
+    "id": "6efa54fd-124a-4a75-9b5c-730b6075ec60",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Sending out aid only once a year cuts down repeated payroll work and bank fees, saving administrative funds across the budget year.",
+      "evidence": "World Bank studies on Philippine cash transfer programs show that running fewer payouts per year lowers administrative processing costs per beneficiary compared to frequent schedules.\n\nAcosta, P., Endo, I., Garcia Garcia Luna, J. A., de Guzman, A., & Okamura, Y. (2019, September). Making payments more efficient for the Philippines conditional cash transfer program (World Bank Social Protection Policy Note No. 20). World Bank Group. https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Families can budget a single yearly lump sum over 12 months without needing extra help in between.",
+      "limitations": "One yearly payout does not cover ongoing monthly food and school bills and creates a large, sudden drain on the annual budget.",
+      "delta": 5,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:09:37+00:00"
+  },
+  {
+    "id": "5411de0a-81f6-4dd4-bc49-cd497cdd88eb",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Giving aid every three months still supports poor families regularly, though households have to budget carefully between payouts.",
+      "evidence": "Under Section 7(a–d) of Republic Act No. 11310, 4Ps grants are computed monthly for poor households, while World Bank operational reviews show that multi-month batching (quarterly or bi-monthly) still delivers predictable income support when payouts stay on schedule (Pantawid Pamilyang Pilipino Program [4Ps] Act, 2019; Acosta et al., 2019, pp. 2–3).",
+      "assumptions": "Families can stretch their cash across three months without running out of food or school money.",
+      "limitations": "Low-income families with zero savings may still struggle during the third month before the next payout.",
+      "delta": 10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:18:37+00:00"
+  },
+  {
+    "id": "1bcbee87-6019-4923-a097-57de27e1e459",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Giving cash only once a year leaves poor families without help for 11 months, forcing them to borrow money for daily food and school costs.",
+      "evidence": "Section 2 and Section 7 of Republic Act No. 11310 structure 4Ps grants around recurring monthly health and school needs (10 to 12 months per year) specifically because once-a-year aid does not match everyday household bills (Pantawid Pamilyang Pilipino Program [4Ps] Act, 2019).",
+      "assumptions": "Households do not receive any other regular cash aid during the rest of the year.",
+      "limitations": "A single yearly payout can still help pay for large one-off costs like school enrolment or farm tools.",
+      "delta": -15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 2,
+    "updated": "2026-12-14T21:50:40+00:00"
+  },
+  {
+    "id": "50821d42-28ac-4dfd-8af7-559f8c0bd71d",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "One-time aid helps families survive a sudden emergency, but it does not fix ongoing poverty or cover recurring bills.",
+      "evidence": "Section III of DSWD Memorandum Circular No. 04, s. 2024 limits AKAP to targeted, short-term inflation relief rather than continuous anti-poverty support (Department of Social Welfare and Development [DSWD], 2024).",
+      "assumptions": "Beneficiaries face a temporary crisis rather than long-term chronic poverty.",
+      "limitations": "One-time aid is still the fairest and fastest way to help victims right after a typhoon, fire, or sudden medical emergency.",
+      "delta": -5,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:25:23+00:00"
+  },
+  {
+    "id": "1a69f52d-8934-49b2-adf9-8e15cd1e631a",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Checking compliance, preparing payrolls, and releasing cash 12 times a year creates heavy paperwork and delays for staff.",
+      "evidence": "A World Bank study on Philippine cash transfers notes that DSWD moved away from monthly releases to bi-monthly batching because running verification and manual liquidation every 30 days creates severe operational bottlenecks (Acosta et al., 2019, pp. 2–3).",
+      "assumptions": "Staff still have to verify attendance and liquidate payroll records manually or semi-manually each cycle.",
+      "limitations": "Even with automated bank transfers, monthly payouts still stall when rural beneficiaries lack bank accounts, e-wallet access, or reliable signal.",
+      "delta": -10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:29:05+00:00"
+  },
+  {
+    "id": "a48debfb-2f3a-4675-b8fb-8b893b94c438",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Processing payroll and sending out aid only once a year keeps staff workload and bank processing fees very low.",
+      "evidence": "World Bank delivery guidelines show that fewer annual payment cycles reduce recurring payroll generation and payout administration costs compared to frequent schedules (Acosta et al., 2019, pp. 2–3).",
+      "assumptions": "Agencies process one clean, unified beneficiary list per year without mid-year repeat runs.",
+      "limitations": "Handling millions of beneficiaries all at once can still cause long lines and system congestion on the single payout day.",
+      "delta": 10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:30:54+00:00"
+  },
+  {
+    "id": "b6d2a1e6-aa71-4ec6-818e-7d8ba3465367",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "One-time emergency payouts skip long-term compliance tracking, letting agencies hand out cash quickly during a crisis.",
+      "evidence": "Section V and Section VI of DSWD Memorandum Circular No. 04, s. 2024 streamline one-off crisis intake using basic ID checks and one-time social worker assessment under the Ease of Doing Business Act (DSWD, 2024).",
+      "assumptions": "Payout sites have enough cash on hand and staff ready for walk-in processing.",
+      "limitations": "Crowded walk-in venues can still cause long queues and slow manual verification during major disasters.",
+      "delta": 5,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:32:49+00:00"
+  },
+  {
+    "id": "6052d9ca-618d-45af-99fd-5ca971a80605",
+    "kind": "rules",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Transparent explanations and formal appeal mechanisms allow applicants to identify and report inaccurate personal information, incorrect eligibility assessments, and discrepancies in beneficiary records. Correcting these errors improves the accuracy of final beneficiary identification.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.",
+      "assumptions": "Applicants can identify errors in their eligibility assessments, submit supporting evidence, and request corrections. Authorized personnel can review appeals and update beneficiary records accordingly.",
+      "limitations": "Transparent explanations and appeals do not directly improve the accuracy of initial eligibility assessments. Their effectiveness depends on applicants identifying errors, the availability of reliable supporting evidence, and the quality of the appeal review process.",
+      "delta": 5,
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:35:48+00:00"
+  },
+  {
+    "id": "067fe47a-c325-4426-97fd-db9b8de8c484",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Fixed monthly schedules create a clear paper trail and let families know exactly when and how much aid they should receive.",
+      "evidence": "Section 14(d), Section 18, and Section 20 of Republic Act No. 11310 require monthly compliance checks, public financial disclosures, and regular reporting for scheduled 4Ps grants (Pantawid Pamilyang Pilipino Program [4Ps] Act, 2019).",
+      "assumptions": "Payout dates and grant amounts are posted publicly and tracked in a central database.",
+      "limitations": "Frequent monthly releases still require regular audits to catch unliquidated cash advances on time.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:49:44+00:00"
+  },
+  {
+    "id": "555dcd78-b176-40a8-b81b-b55840776c4f",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Predictable payouts every three months give auditors clear cut-off dates to review payrolls and check if funds were properly liquidated.",
+      "evidence": "World Bank reviews of Philippine cash transfers show that structured multi-month payout cycles align compliance verification with clear payroll and liquidation timelines (Acosta et al., 2019, pp. 2–3).",
+      "assumptions": "Each quarter's payroll is closed and audited before the next quarter's funds are released.",
+      "limitations": "Longer three-month gaps between payouts can delay the discovery of missing or uncollected grants.",
+      "delta": 10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:51:26+00:00"
+  },
+  {
+    "id": "1fb13e24-6334-4134-85f7-505e2d1d677d",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Running a payout only once a year gives citizens and auditors fewer chances to spot missing funds, ghost beneficiaries, or payout errors.",
+      "evidence": "World Bank social protection delivery guidelines note that infrequent, once-a-year administrative cycles weaken continuous monitoring and delay grievance resolution compared to regular programs (Lindert et al., 2020, Chapter 8).",
+      "assumptions": "Public reporting and grievance reviews happen mainly around the single annual payout cycle.",
+      "limitations": "Publishing the annual beneficiary list online and requiring COA post-audits can improve accountability.",
+      "delta": -5,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 2,
+    "updated": "2026-12-14T21:52:46+00:00"
+  },
+  {
+    "id": "78943ab8-cfe8-40e0-ba1d-233bcb9c15cf",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Tracking family school attendance, health visits, and bank transactions every single month collects a large amount of sensitive personal data.",
+      "evidence": "Section 11 and Section 13 of the Data Privacy Act of 2012 (Republic Act No. 10173) require strict safeguards because continuous collection of health and family records increases privacy and data-breach risks (Data Privacy Act of 2012, 2012).",
+      "assumptions": "Beneficiary health, school, and payout data are stored and shared across multiple government offices every month.",
+      "limitations": "Strong encryption, role-based access, and strict data-sharing agreements can lower the risk of leaks.",
+      "delta": -15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:56:02+00:00"
+  },
+  {
+    "id": "0bc46f7e-6f00-4850-95a0-2886f84f6ebd",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Updating and sharing family records four times a year exposes less personal data than monthly tracking, though records are still kept long-term.",
+      "evidence": "Under Section 11(c–e) of Republic Act No. 10173, limiting data collection and transfer to quarterly batches reduces unnecessary data exposure while still maintaining active beneficiary records (Data Privacy Act of 2012, 2012).",
+      "assumptions": "Beneficiary databases are secured between quarterly updates and used only for aid delivery.",
+      "limitations": "Central registries still hold sensitive household details year-round and remain a target for unauthorised access.",
+      "delta": -5,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T03:57:34+00:00"
+  },
+  {
+    "id": "06c42d02-f98f-43b2-a609-357260e42ba8",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "56f3af1a-8583-4626-8e38-35b9457864e1",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Collecting and checking family information only once a year minimizes how often personal records are shared across offices.",
+      "evidence": "Section 11(d) of Republic Act No. 10173 supports data minimisation by limiting personal data processing to a single annual verification cycle rather than ongoing monthly surveillance (Data Privacy Act of 2012, 2012).",
+      "assumptions": "Agencies securely archive or dispose of outdated records after each annual validation cycle.",
+      "limitations": "Infrequent system security checks between annual runs can leave stored registry data vulnerable if not maintained.",
+      "delta": 10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T04:00:45+00:00"
+  },
+  {
+    "id": "95711843-108b-43b4-a863-3d62c0ddb816",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Checking beneficiary lists every month keeps records fresh, quickly removing ineligible households and updating family changes.",
+      "evidence": "Section 14(d) of Republic Act No. 11310 mandates monthly compliance verification so cash grants go only to households actively meeting eligibility rules (Pantawid Pamilyang Pilipino Program [4Ps] Act, 2019).",
+      "assumptions": "Local health centers, schools, and DSWD offices submit accurate monthly updates on time.",
+      "limitations": "Frequent monthly updates can still miss newly poor families if open registration is closed.",
+      "delta": 15,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T04:01:56+00:00"
+  },
+  {
+    "id": "098e5df1-8594-4cc5-bdd8-e81e3947e500",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Reviewing beneficiary lists every three months catches major changes—like moved families or graduated students—without overwhelming staff.",
+      "evidence": "World Bank social protection delivery guidelines highlight that periodic multi-month database updates keep targeting accurate while giving staff enough time to clean records (Lindert et al., 2020, Chapter 4 & Chapter 8).",
+      "assumptions": "Grievance desks and local offices process list updates before each quarterly cut-off.",
+      "limitations": "Families who suddenly lose income mid-quarter must wait up to three months to be added.",
+      "delta": 10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T04:05:39+00:00"
+  },
+  {
+    "id": "2a0ec77f-5b12-4757-9b45-4b29a0be8efb",
+    "kind": "rules",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "0033576a-167e-4220-abb9-cdec3a32fb01",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Rushed, one-time payouts often rely on quick walk-in checks, making it easier for unqualified people to slip in or eligible victims to be missed.",
+      "evidence": "Commission on Audit (COA) reviews of DSWD one-off crisis payouts flagged ₱397 million in duplicate releases and ₱768 million in undocumented claims caused by rushed validation during mass distributions (Commission on Audit [COA], 2024; DSWD, 2024).",
+      "assumptions": "Emergency intake relies on rapid manual screening rather than full household poverty assessments.",
+      "limitations": "Real-time ID crossmatching (such as PhilSys verification) at payout sites can catch duplicate claimants right away.",
+      "delta": -10,
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-09T04:08:07+00:00"
+  },
+  {
+    "id": "0930d8a4-c731-4ef4-b2ef-f5b29bae37ab",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The combination of extensive data collection and limited explanations significantly undermines transparency and accountability. Applicants provide substantial personal information without sufficient understanding of how their data influences eligibility decisions. This makes it more difficult to identify data misuse, challenge incorrect assessments, and hold responsible authorities accountable.",
+      "evidence": "Republic Act No. 10173 (2012), Data Privacy Act of 2012, Section 11: General Data Privacy Principles, particularly transparency, legitimate purpose, and proportionality.\n\n⁠National Privacy Commission – Data Privacy Act of 2012",
+      "assumptions": "Extensive personal information is collected and used in eligibility assessments, while applicants receive limited explanations about how their information influences decisions and how incorrect decisions can be challenged.",
+      "limitations": "The model does not account for independent audits, separate privacy notices, regulatory oversight, or alternative grievance mechanisms that may mitigate the negative consequences of this combination.",
+      "delta": -15,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "a61dc14e-9293-449a-8990-7b6cdd1b8530",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:04:35+00:00"
+  },
+  {
+    "id": "a9dd695f-4180-4ca5-b7f8-184d492a48ce",
+    "kind": "interactions",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "559ce9c1-11bb-44df-b0c7-c7a71295d217",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Handing out physical cash 12 times a year takes heavy staff time, travel, security, and long queues every month, which slows down payouts and wastes administrative budget.",
+      "evidence": "World Bank. (2019). Making Payments More Efficient for the Philippines Conditional Cash Transfer Program (World Bank Social Protection Policy Note No. 20, \"Payment Process and Timeline\" & \"Payment Modes,\" pp. 4–6 — documenting that over-the-counter physical cash payouts in 4Ps require 4 weeks for payout scheduling/completion plus 1 month for liquidation and cost ₱14–₱50 per transaction). https://documents1.worldbank.org/curated/en/256871570114418026/pdf/Making-Payments-More-Efficient-for-the-Philippines-Conditional-Cash-Transfer-Program.pdf",
+      "assumptions": "Staff have to manually verify IDs, transport cash, and balance records at physical sites every single month.",
+      "limitations": "Does not account for local cash-out partners or community centers that could reduce travel and waiting lines.",
+      "delta": -12,
+      "variable2": "5b1001ce-7b24-4011-9812-5aaa30145387",
+      "option2": "fe520157-aab4-4d0c-9b80-5da380d5a218",
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:23:38+00:00"
+  },
+  {
+    "id": "baf63cae-de86-4747-8bfc-2ea3869739c9",
+    "kind": "interactions",
+    "data": {
+      "author": "Tom",
+      "variable": "19c386e2-df51-434b-8532-e404ec6e3deb",
+      "option": "ba827932-8e8b-4df6-83f2-353c20273150",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Checking beneficiary records every three months keeps household lists up to date without overloading staff, ensuring aid goes to the right people.",
+      "evidence": "Albert, J. R. G., Orbeta, A. C., Jr., Melad, K. A. M., & Mahmoud, M. A. (2024). Is the 4Ps Targeting and Reaching the \"Right\" Beneficiaries? An Assessment of the Veracity of the List of Pantawid Pamilya/4Ps Beneficiaries (PIDS Discussion Paper Series No. 2024-27 — Abstract & Data Veracity Analysis on static vs. dynamic household record consistency, pp. ii, 1–2). Philippine Institute for Development Studies (PIDS). https://doi.org/10.62986/dp2024.27",
+      "assumptions": "Beneficiary records are checked and updated before each quarterly payout using reliable local or government records.",
+      "limitations": "Families who face sudden emergencies in the middle of a quarter will have to wait until the next check to be included.",
+      "delta": 10,
+      "variable2": "019b83b8-ba19-4edf-8b93-e0f098881d50",
+      "option2": "80ede976-6ee2-4fa1-86a0-e4a131eddf09",
+      "contributors": [
+        "Tom"
+      ],
+      "updatedBy": "Tom"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T06:33:43+00:00"
+  },
+  {
+    "id": "7d5f1496-ffa7-44e8-9595-a844354c1c85",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The combination of limited explanations and limited human review weakens both external and internal accountability mechanisms. Applicants have insufficient information to challenge incorrect decisions, while limited internal review reduces the likelihood of detecting and correcting errors. Together, these conditions increase the risk of erroneous or unjust decisions remaining unresolved.",
+      "evidence": "Tabassi, E. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). National Institute of Standards and Technology (NIST).\n\n⁠https://doi.org/10.6028/NIST.AI.100-1",
+      "assumptions": "Applicants receive limited explanations of eligibility decisions, and only a small proportion of decisions undergo human review. Both mechanisms are important for detecting errors and ensuring accountability.",
+      "limitations": "The model does not account for independent audits, external regulatory oversight, or alternative complaint mechanisms that may compensate for limited explanations and human review.",
+      "delta": -10,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:34:03+00:00"
+  },
+  {
+    "id": "65bae351-8e7f-4cc6-a278-5a6deaa04d05",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "219619c1-ca40-4447-8fab-cd9a6f966bab",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Combining fully automated eligibility decisions with limited explanations increases the risk of unfair exclusion. Applicants may be unable to understand the basis of automated decisions, identify incorrect information, or effectively challenge erroneous outcomes.",
+      "evidence": "Lindert et al. (2020). Sourcebook on the Foundations of Social Protection Delivery Systems. World Bank.\n\n⁠https://doi.org/10.1596/978-1-4648-1577-5",
+      "assumptions": "Fully automated eligibility decisions may contain errors, and limited explanations prevent applicants from adequately understanding and challenging incorrect outcomes.",
+      "limitations": "The model does not account for the reliability of automated decision mechanisms, independent audits, or alternative grievance mechanisms that may help identify and correct unfair decisions.",
+      "delta": -10,
+      "variable2": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option2": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:38:11+00:00"
+  },
+  {
+    "id": "543a824b-1e9c-49fa-bd36-1297ce771169",
+    "kind": "interactions",
+    "data": {
+      "author": "s3an_xx",
+      "variable": "dd6f686d-d8ae-4c19-b1c5-42ce373f02e3",
+      "option": "7d1f7476-097d-46b2-807b-8d5958198e35",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Combining minimal data collection with transparent decisions and formal appeal mechanisms strengthens data privacy and protection. Applicants can understand how their personal information influences eligibility decisions and request corrections without being required to disclose unnecessary personal information.",
+      "evidence": "Republic Act No. 10173 (2012), Data Privacy Act of 2012, Section 11 (General Data Privacy Principles) and Section 16 (Rights of the Data Subject).\n\n⁠https://privacy.gov.ph/data-privacy-act/",
+      "assumptions": "Only necessary personal information is collected, decision notices are communicated securely, and appeal procedures allow applicants to correct inaccurate personal information without unnecessary disclosure.",
+      "limitations": "The model does not account for unauthorized access, insecure data storage, data breaches, or improper disclosure of personal information during the appeal process.",
+      "delta": 5,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "1e7514ff-ad51-477b-8384-70a456e98fc8",
+      "contributors": [
+        "s3an_xx"
+      ],
+      "updatedBy": "s3an_xx"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T07:39:57+00:00"
+  },
+  {
+    "id": "9a782595-ad8f-42f9-b864-63541c1a6256",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "No person catches households the score wrongly excludes; Listahanan's exclusion error was 18% for the first models and 8% for Listahanan 2.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:17:29+00:00"
+  },
+  {
+    "id": "62992b1a-bb94-4ea1-aa2c-1dda91314f12",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Household income and employment data used for automated scoring are only 71-76% accurate, and urban targeting about 40%.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:19:14+00:00"
+  },
+  {
+    "id": "70fee917-bcbc-44c0-9aa3-06554ecbd90b",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "There is no clear path for a household to have an automated decision reviewed, the failure the Robodebt Royal Commission found.",
+      "evidence": "Royal Commission into the Robodebt Scheme (2023), Recommendation 17.1, via Parliament of Australia FlagPost. https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/FlagPost/2023/July/Robodebt-RC-legislative-recommendations",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:20:34+00:00"
+  },
+  {
+    "id": "17c5a28a-ad18-401f-aa0b-2087c79fd6e0",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "The Data Privacy Act gives people the right to know about automated processing that is the sole basis of a decision about them.",
+      "evidence": "Republic Act No. 10173 (Data Privacy Act of 2012), Sec. 16(c)(6). https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:20:58+00:00"
+  },
+  {
+    "id": "f0e3c0e9-550c-4f71-8dd0-ae2a19f4978a",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Almost no staff time is needed per case.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": 15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:19+00:00"
+  },
+  {
+    "id": "1c94a281-90d6-48d8-97d7-b9877fa9c131",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Automated scoring keeps the cost per case low and predictable as the caseload grows.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "The system decides from registry data and the proxy means test score alone, with no person checking the result. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Accuracy figures are national averages from 2018 and 2025 studies, not one program's.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:37+00:00"
+  },
+  {
+    "id": "ccf4e5e3-f83e-4fef-a755-c90f6d3e1ec2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "4Ps now registers CBMS-identified households, checks identity through PhilSys, and has a social worker confirm eligibility, which catches score errors.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:21:57+00:00"
+  },
+  {
+    "id": "458fa2ee-3e77-4ea5-8d6d-16d59aae4ff8",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "A social worker's validation catches errors in registry data that is only 71-76% accurate.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/ ; PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:18+00:00"
+  },
+  {
+    "id": "cee41cec-410e-4a37-91d1-3795e773f34f",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "The social worker checks against the fixed eligibility criteria in RA 11310, so decisions are consistent and explainable.",
+      "evidence": "Republic Act No. 11310 (4Ps Act), Sec. 6. https://legacy.senate.gov.ph/republic_acts/ra%2011310.pdf",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:37+00:00"
+  },
+  {
+    "id": "cdfd5777-cafb-4315-afe2-fc358361eedb",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "d0b10910-1ebe-4da6-bc59-cd97c64cc144",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Validation adds one field step per household.",
+      "evidence": "DSWD Pantawid Pamilya (23 Mar 2026). 4Ps to register new family beneficiaries using CBMS data. https://pantawid.dswd.gov.ph/2026/03/4ps-to-register-new-family-beneficiaries-using-cbms-data/",
+      "assumptions": "The system pre-screens and a social worker validates and confirms each new household, as the March 2026 4Ps rollout plans.",
+      "limitations": "Assumes a social worker is available for every new household; staffing may not keep up.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:22:57+00:00"
+  },
+  {
+    "id": "becfca8e-6488-41df-9b25-1673e6ed5704",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "The social worker's assessment decides the aid, and urgent cases may proceed with incomplete documents.",
+      "evidence": "DSWD Field Office X. Assistance to Individuals in Crisis Situation. https://fo10.dswd.gov.ph/services/assistance-in-crisis-situation/to-individuals",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:23:17+00:00"
+  },
+  {
+    "id": "c3c212ff-cdf6-4c77-8e4e-520c56c92093",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Every case needs an assessment, and a Social Case Study Report for aid above Php5,000.",
+      "evidence": "DSWD Field Office X. Assistance to Individuals in Crisis Situation. https://fo10.dswd.gov.ph/services/assistance-in-crisis-situation/to-individuals",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:24:14+00:00"
+  },
+  {
+    "id": "2fe613ee-7039-401c-8ae9-ebfc1dfc5d86",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "COA's 2025 audit flagged P397.45 million in duplicate, multiple and overlapping AICS payments under case-by-case decisions.",
+      "evidence": "Inquirer (21 Oct 2026). COA flags P397M duplicate, overlapping AICS payments. https://newsinfo.inquirer.net/2327916/coa-flags-p397m-duplicate-overlapping-aics-payments",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:24:39+00:00"
+  },
+  {
+    "id": "bcdbf3a7-5cb4-459d-a678-55189f28ded8",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4441e740-b208-411c-8623-e21ec2041ef0",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "The AICS budget line grew from P34.277 billion in 2024 to P44.744 billion in 2025, and DSWD had 2,993 regular staff for about 61.6 million clients in 2022.",
+      "evidence": "Philstar (7 Jan 2025). DSWD's AICS gets additional P9.5 billion this year. https://www.philstar.com/headlines/2025/01/07/2412353/dswds-aics-gets-additional-p95-billion-year ; Manila Bulletin (23 Aug 2022). Recto on DSWD: so many clients, so few employees. https://mb.com.ph/2022/08/23/recto-on-dswd-so-many-clients-so-few-employees",
+      "assumptions": "A social worker assesses each applicant and decides, as in AICS.",
+      "limitations": "COA and budget figures are national AICS totals, not one LGU's.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:00+00:00"
+  },
+  {
+    "id": "e92a8564-4d15-46e9-9a8a-55dd41a731ab",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "The Dutch childcare benefits algorithm ran with no meaningful human oversight and wrongly flagged tens of thousands of parents.",
+      "evidence": "Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:27+00:00"
+  },
+  {
+    "id": "4f490d2d-d046-473a-bf61-6d04fb8d4533",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Without routine review, wrong flags and exclusions stay in the list until someone complains, as in the Dutch case.",
+      "evidence": "Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:25:48+00:00"
+  },
+  {
+    "id": "e330a3d2-b1e5-4c7b-ac4e-37994a64498c",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Waiting for complaints leaves the path to review to the household (Robodebt Royal Commission, Rec. 17.1).",
+      "evidence": "Royal Commission into the Robodebt Scheme (2023), Recommendation 17.1, via Parliament of Australia FlagPost. https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/FlagPost/2023/July/Robodebt-RC-legislative-recommendations",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": -10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:26:09+00:00"
+  },
+  {
+    "id": "66c49b10-8207-432c-b110-231c3d2b688e",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Staff handle only the cases that come back.",
+      "evidence": "Hypothetical model assumption; no measured figure behind this weight.",
+      "assumptions": "A person looks at a decision only when the household complains. This reading of the option is a model assumption. Hypothetical model assumption; no measured figure behind this weight.",
+      "limitations": "Evidence comes from automated benefit systems abroad (Netherlands, Australia), not a Philippine program.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:01+00:00"
+  },
+  {
+    "id": "0c074250-5073-4886-bc8d-ea6ce797dc33",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Listahanan's design posts the list in the barangay for 30 days and has a Local Verification Committee decide complaints, so wrongly excluded households get a second look.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:23+00:00"
+  },
+  {
+    "id": "3c13e771-52e0-4df1-81b7-6e7c4ce0e888",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Reviewing rejections and uncertain cases corrects some targeting errors without reviewing every case.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:27:48+00:00"
+  },
+  {
+    "id": "42df8b77-9874-4c58-a757-892b28e00a55",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Each rejection gets a documented review by a named committee within five days.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:07+00:00"
+  },
+  {
+    "id": "c3e7a96d-275e-4195-a6ff-f0fc5ba30cc9",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "70b2c2a5-5d91-478f-b357-625b2ddef952",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "Review adds staff time only for rejections and flagged cases.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person reviews every rejection and every case flagged as uncertain, and committees decide within the five days the design sets.",
+      "limitations": "Based on Listahanan's design; actual committee performance may differ by LGU.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:27+00:00"
+  },
+  {
+    "id": "21283068-55d6-4f0d-b883-d846b3b5b2ce",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "Every case gets a person, so no household is excluded by the score alone.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 15,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:28:45+00:00"
+  },
+  {
+    "id": "5b9b21b1-fafb-41c2-803e-83061f9881c2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "02542f2f-61ea-47d0-926c-8353cf8686c4",
+      "reason": "Every decision has a person accountable for it and a record of the review.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 10,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:29:34+00:00"
+  },
+  {
+    "id": "3541abdf-a215-413b-88a5-b7f6509e6d17",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "A person checks every case, which catches some data errors.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": 5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:29:54+00:00"
+  },
+  {
+    "id": "5e4676b9-8789-4e30-9179-bcd8658244c2",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "3f3d337a-414d-436e-a316-6e669b8e647f",
+      "reason": "In Listahanan 1, 1,441,874 complaints and appeals were filed and about 80% needed a household visit; reviewing every case multiplies that load.",
+      "evidence": "World Bank (2018). Listahanan targeting system, Social Protection Policy Note 16. https://documents1.worldbank.org/curated/pt/830621542293177821/pdf/132110-PN-P162701-SPL-Policy-Note-16-Listahanan.pdf",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": -20,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:30:16+00:00"
+  },
+  {
+    "id": "4086ed7a-95f7-4ea5-8721-df99b72716ff",
+    "kind": "rules",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "3173a591-8a47-41be-8bf2-5503c7794d70",
+      "indicator": "cd92e72a-195b-40c0-bb3a-ba27f907a7d9",
+      "reason": "Reviewing every case needs added staff on an already thin DSWD workforce.",
+      "evidence": "Manila Bulletin (23 Aug 2022). Recto on DSWD: so many clients, so few employees. https://mb.com.ph/2022/08/23/recto-on-dswd-so-many-clients-so-few-employees",
+      "assumptions": "A person signs off on every eligibility decision before it stands.",
+      "limitations": "DSWD staffing figures are from 2022.",
+      "delta": -5,
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:30:36+00:00"
+  },
+  {
+    "id": "f7df0e2a-757f-4530-928e-88dccaae9f7d",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "874bfe9d-5e6d-4628-9b01-2521ddcb15f3",
+      "reason": "When the score alone decides and a person looks only after a complaint, a household wrongly excluded by data that is only 71-76% accurate stays excluded unless it knows to complain, the pattern seen in Robodebt and the Dutch child benefit case.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain ; Amnesty International (25 Oct 2021). Xenophobic machines: Dutch child benefit scandal. https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+      "assumptions": "Fully automated decisions stand unless the household complains, and many wrongly excluded households do not complain.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -15,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:31:45+00:00"
+  },
+  {
+    "id": "2ab33cbb-bfab-4996-af26-6571dd9c354c",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "Scoring errors from registry data that is only 71-76% accurate stay on the list, because no reviewer sees most automated decisions and few wrongly excluded households complain.",
+      "evidence": "PIDS (2025). 4Ps reaches the poor but data gaps remain. https://www.pids.gov.ph/details/news/press-releases/pids-4ps-reaches-the-poor-but-data-gaps-remain",
+      "assumptions": "Fully automated decisions stand unless the household complains, and many wrongly excluded households do not complain.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -5,
+      "variable2": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option2": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:07+00:00"
+  },
+  {
+    "id": "915272fe-8ed5-4cfc-82ce-7c629ec7d03a",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "04a08cea-704e-42d8-a34e-e06be30db7ca",
+      "option": "814f2d93-a45a-4442-9438-507ae57d88d3",
+      "indicator": "58e65d52-1158-4074-8f0d-c0736e8a04dd",
+      "reason": "The 4Ps law revalidates households only every three years, so a household whose situation changes keeps its old result, and with limited review no person checks it in between.",
+      "evidence": "Republic Act No. 11310 (4Ps Act), Sec. 5. https://legacy.senate.gov.ph/republic_acts/ra%2011310.pdf",
+      "assumptions": "Eligibility runs on existing registry records with no fresh validation, and a person looks at a case only after a complaint.",
+      "limitations": "The extra weight is a model judgment of how the two options compound; no study measures the combined effect.",
+      "delta": -10,
+      "variable2": "019b83b8-ba19-4edf-8b93-e0f098881d50",
+      "option2": "fd8a4a7b-8bec-4f2c-9994-d85c814a1bfd",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:31+00:00"
+  },
+  {
+    "id": "d44d0f74-7fe1-49c8-b85a-f50ca1f71951",
+    "kind": "interactions",
+    "data": {
+      "author": "Sherwin",
+      "variable": "737a4efe-725e-41c0-b0b3-c06e676fa122",
+      "option": "4e068445-56c8-4bad-aff7-3c0ff2523ecd",
+      "indicator": "fd72d20d-d0c8-4d35-9b42-e63fbdfac6d8",
+      "reason": "Collecting extensive personal data and feeding it into decisions no person reviews goes against the Data Privacy Act's proportionality principle and its right to know about decisions based only on automated processing.",
+      "evidence": "Republic Act No. 10173 (Data Privacy Act of 2012), Sec. 11 and Sec. 16(c)(6). https://www.privacy.gov.ph/data-privacy-act/",
+      "assumptions": "The system collects more personal data than eligibility needs and uses all of it for automated scoring.",
+      "limitations": "A legal-risk judgment; no measured figure behind this weight.",
+      "delta": -10,
+      "variable2": "d8c0bd09-af66-4a7f-9484-961df57687b9",
+      "option2": "a61dc14e-9293-449a-8990-7b6cdd1b8530",
+      "contributors": [
+        "Sherwin"
+      ],
+      "updatedBy": "Sherwin"
+    },
+    "revision": 1,
+    "updated": "2026-12-14T13:32:53+00:00"
+  }
+]
